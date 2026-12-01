@@ -1,13 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-11-30 20:35:58 ===
-[I] 11-24 18:39:44 BadgerService: Keepalive scheduled in 900s
-[W] 11-24 18:39:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[W] 11-24 18:39:44 BadgerService: startRealtimeSync: in backoff for 18s more � skipping
-[I] 11-24 18:39:46 LogShipper: Shipped 410 log lines to badger-logs/android/samsung_sm-s921u.txt
-[E] 11-24 18:40:49 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #84 in 300s)
-[E] 11-24 18:40:49 BadgerService: Realtime: 84 consecutive failures � cooling down 5 min
-[E] 11-24 18:45:49 BadgerService: Unhandled coroutine: IndexOutOfBoundsException: index: 5, size: 5
-[E] 11-24 18:46:35 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #85 in 300s)
-[E] 11-24 18:46:35 BadgerService: Realtime: 85 consecutive failures � cooling down 5 min
+=== samsung SM-S921U | v216 | shipped 2026-11-30 20:50:58 ===
 [E] 11-24 18:52:22 BadgerService: Realtime: 86 consecutive failures � cooling down 5 min
 [E] 11-24 18:52:22 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #86 in 300s)
 [I] 11-24 18:54:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
@@ -499,3 +490,12 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 11-30 20:21:00 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
 [I] 11-30 20:35:58 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 11-30 20:35:58 BadgerService: Keepalive scheduled in 900s
+[I] 11-30 20:36:00 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 11-30 20:43:05 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[I] 11-30 20:43:07 BadgerService: Realtime subscribed OK -- badger-svc-73b93f6e-2fc5-44e2-b061-48032720e76a status=SUBSCRIBED
+[W] 11-30 20:43:32 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
+[W] 11-30 20:43:33 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 11-30 20:44:20 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
+[I] 11-30 20:44:32 BadgerService: Realtime subscribed OK -- badger-svc-1eeab6d9-91e4-47cc-a3c4-b0d4005c08fd status=SUBSCRIBED
+[I] 11-30 20:50:58 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 11-30 20:50:58 BadgerService: Keepalive scheduled in 900s
