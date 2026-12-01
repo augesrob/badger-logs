@@ -1,4 +1,4 @@
-=== samsung SM-S948U | v216 | shipped 2026-12-01 05:16:03 ===
+=== samsung SM-S948U | v216 | shipped 2026-12-01 05:37:00 ===
 [I] 11-30 01:16:02 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 11-30 01:16:02 BadgerService: Keepalive scheduled in 900s
 [I] 11-30 01:16:04 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s948u.txt
@@ -465,3 +465,36 @@
 [I] 12-01 05:16:03 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-01 05:16:03 BadgerService: Keepalive scheduled in 900s
 [W] 12-01 05:16:03 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-01 05:16:05 LogShipper: Shipped 466 log lines to badger-logs/android/samsung_sm-s948u.txt
+[I] 12-01 05:21:59 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
+[I] 12-01 05:21:59 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
+[W] 12-01 05:21:59 BadgerService: FGS microphone blocked � starting without mic FGS type
+[W] 12-01 05:21:59 AuthManager: JWT refresh failed: No refresh token found in current session
+[I] 12-01 05:21:59 AuthManager: Session expired — trying HWID silent login
+[I] 12-01 05:21:59 BadgerService: Keepalive scheduled in 900s
+[I] 12-01 05:21:59 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-01 05:22:00 AuthManager: HWID silent login for millerjo1986@gmail.com
+[I] 12-01 05:22:00 TTS: Engine initialized OK
+[I] 12-01 05:22:00 TTS: Speaking: Badger live monitoring active
+[I] 12-01 05:22:01 FCM: ?? FCM Token: cRlCDBUBTJiXJzVIZO6T...
+[E] 12-01 05:22:01 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[W] 12-01 05:22:01 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-01 05:22:01 BadgerRepo: getLiveMovement FAILED: StandaloneCoroutine was cancelled
+[I] 12-01 05:22:01 AuthManager: Sign in OK — joemiller role=admin
+[I] 12-01 05:22:01 AuthManager: HWID silent login OK
+[I] 12-01 05:22:01 AuthManager: Profile realtime watch started for 7122b9b1-0809-4343-8325-6157ad2939c8
+[I] 12-01 05:22:02 BadgerService: Realtime subscribed OK -- badger-svc-12291db4-c429-47f2-9806-4ac9e2e64414 status=SUBSCRIBED
+[I] 12-01 05:37:00 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-01 05:37:00 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
+[W] 12-01 05:37:00 BadgerService: FGS microphone blocked � starting without mic FGS type
+[W] 12-01 05:37:00 AuthManager: JWT refresh failed: No refresh token found in current session
+[I] 12-01 05:37:00 AuthManager: Session expired — trying HWID silent login
+[I] 12-01 05:37:00 BadgerService: Keepalive scheduled in 900s
+[I] 12-01 05:37:00 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-01 05:37:00 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-01 05:37:00 BadgerService: Keepalive scheduled in 900s
+[W] 12-01 05:37:00 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-01 05:37:00 FCM: ?? FCM Token: cRlCDBUBTJiXJzVIZO6T...
+[I] 12-01 05:37:00 AuthManager: HWID silent login for millerjo1986@gmail.com
