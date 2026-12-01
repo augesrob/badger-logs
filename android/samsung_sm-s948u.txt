@@ -1,24 +1,4 @@
-=== samsung SM-S948U | v216 | shipped 2026-12-01 05:37:00 ===
-[I] 11-30 01:16:02 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 11-30 01:16:02 BadgerService: Keepalive scheduled in 900s
-[I] 11-30 01:16:04 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s948u.txt
-[I] 11-30 01:31:02 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 11-30 01:31:02 BadgerService: Keepalive scheduled in 900s
-[W] 11-30 01:31:02 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 11-30 01:31:04 LogShipper: Shipped 316 log lines to badger-logs/android/samsung_sm-s948u.txt
-[I] 11-30 01:46:02 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[W] 11-30 01:46:02 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 11-30 01:46:02 BadgerService: Keepalive scheduled in 900s
-[I] 11-30 01:46:04 LogShipper: Shipped 320 log lines to badger-logs/android/samsung_sm-s948u.txt
-[I] 11-30 02:01:02 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 11-30 02:01:02 BadgerService: Keepalive scheduled in 900s
-[W] 11-30 02:01:02 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 11-30 02:01:04 LogShipper: Shipped 324 log lines to badger-logs/android/samsung_sm-s948u.txt
-[I] 11-30 02:16:02 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 11-30 02:16:02 BadgerService: Keepalive scheduled in 900s
-[W] 11-30 02:16:02 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 11-30 02:16:04 LogShipper: Shipped 328 log lines to badger-logs/android/samsung_sm-s948u.txt
-[I] 11-30 02:31:02 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+=== samsung SM-S948U | v216 | shipped 2026-12-01 05:52:00 ===
 [I] 11-30 02:31:02 BadgerService: Keepalive scheduled in 900s
 [W] 11-30 02:31:02 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 11-30 02:31:04 LogShipper: Shipped 332 log lines to badger-logs/android/samsung_sm-s948u.txt
@@ -498,3 +478,24 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [W] 12-01 05:37:00 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-01 05:37:00 FCM: ?? FCM Token: cRlCDBUBTJiXJzVIZO6T...
 [I] 12-01 05:37:00 AuthManager: HWID silent login for millerjo1986@gmail.com
+[E] 12-01 05:37:00 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 12-01 05:37:00 TTS: Engine initialized OK
+[I] 12-01 05:37:00 TTS: Speaking: Badger live monitoring active
+[I] 12-01 05:37:00 AuthManager: Sign in OK — joemiller role=admin
+[I] 12-01 05:37:00 AuthManager: HWID silent login OK
+[I] 12-01 05:37:00 AuthManager: Profile realtime watch started for 7122b9b1-0809-4343-8325-6157ad2939c8
+[I] 12-01 05:37:01 BadgerService: Realtime subscribed OK -- badger-svc-dd109d63-62c0-41be-8540-ed9b7c1401ca status=SUBSCRIBED
+[I] 12-01 05:37:01 LogShipper: Shipped 499 log lines to badger-logs/android/samsung_sm-s948u.txt
+[I] 12-01 05:52:00 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-01 05:52:00 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
+[W] 12-01 05:52:00 BadgerService: FGS microphone blocked � starting without mic FGS type
+[W] 12-01 05:52:00 AuthManager: JWT refresh failed: No refresh token found in current session
+[I] 12-01 05:52:00 AuthManager: Session expired — trying HWID silent login
+[I] 12-01 05:52:00 BadgerService: Keepalive scheduled in 900s
+[I] 12-01 05:52:00 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-01 05:52:00 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-01 05:52:00 BadgerService: Keepalive scheduled in 900s
+[W] 12-01 05:52:00 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-01 05:52:00 FCM: ?? FCM Token: cRlCDBUBTJiXJzVIZO6T...
