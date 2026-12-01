@@ -1,25 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-11-25 09:39:45 ===
-[E] 11-24 18:00:24 BadgerService: Realtime: 77 consecutive failures � cooling down 5 min
-[E] 11-24 18:06:10 BadgerService: Realtime: 78 consecutive failures � cooling down 5 min
-[E] 11-24 18:06:10 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #78 in 300s)
-[I] 11-24 18:09:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 11-24 18:09:44 BadgerService: Keepalive scheduled in 900s
-[W] 11-24 18:09:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[W] 11-24 18:09:44 BadgerService: startRealtimeSync: in backoff for 86s more � skipping
-[I] 11-24 18:09:46 LogShipper: Shipped 390 log lines to badger-logs/android/samsung_sm-s921u.txt
-[E] 11-24 18:11:57 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #79 in 300s)
-[E] 11-24 18:11:57 BadgerService: Realtime: 79 consecutive failures � cooling down 5 min
-[E] 11-24 18:17:43 BadgerService: Realtime: 80 consecutive failures � cooling down 5 min
-[E] 11-24 18:17:43 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #80 in 300s)
-[E] 11-24 18:23:29 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #81 in 300s)
-[E] 11-24 18:23:29 BadgerService: Realtime: 81 consecutive failures � cooling down 5 min
-[I] 11-24 18:24:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 11-24 18:24:44 BadgerService: Keepalive scheduled in 900s
-[W] 11-24 18:24:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[W] 11-24 18:24:44 BadgerService: startRealtimeSync: in backoff for 225s more � skipping
-[I] 11-24 18:24:46 LogShipper: Shipped 401 log lines to badger-logs/android/samsung_sm-s921u.txt
-[E] 11-24 18:29:16 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #82 in 300s)
-[E] 11-24 18:29:16 BadgerService: Realtime: 82 consecutive failures � cooling down 5 min
+=== samsung SM-S921U | v216 | shipped 2026-11-30 20:20:58 ===
 [E] 11-24 18:35:02 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #83 in 300s)
 [E] 11-24 18:35:02 BadgerService: Realtime: 83 consecutive failures � cooling down 5 min
 [I] 11-24 18:39:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
@@ -449,3 +428,74 @@
 [I] 11-25 09:39:45 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 11-25 09:39:45 BadgerService: Keepalive scheduled in 900s
 [W] 11-25 09:39:45 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 11-25 09:39:47 LogShipper: Shipped 450 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 11-25 09:54:45 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 11-25 09:54:45 BadgerService: Keepalive scheduled in 900s
+[W] 11-25 09:54:45 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 11-25 09:54:50 LogShipper: Ship failed HTTP 500: 
+[I] 11-25 10:09:45 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[W] 11-25 10:09:45 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 11-25 10:09:45 BadgerService: Keepalive scheduled in 900s
+[W] 11-25 10:09:47 LogShipper: Ship failed HTTP 500: 
+[W] 11-25 10:17:34 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
+[I] 11-30 19:34:40 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
+[I] 11-30 19:34:40 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
+[W] 11-30 19:34:40 BadgerService: FGS microphone blocked � starting without mic FGS type
+[W] 11-30 19:34:40 AuthManager: JWT refresh failed: No refresh token found in current session
+[I] 11-30 19:34:40 AuthManager: Session expired — trying HWID silent login
+[I] 11-30 19:34:41 AuthManager: HWID silent login for felipe@badgerliquor.com
+[I] 11-30 19:34:41 BadgerService: Keepalive scheduled in 900s
+[I] 11-30 19:34:41 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 11-30 19:34:41 FCM: ?? FCM Token: dvTBy6v-SeeqNwaR4dsK...
+[E] 11-30 19:34:41 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 11-30 19:34:41 TTS: Engine initialized OK
+[I] 11-30 19:34:41 TTS: Speaking: Badger live monitoring active
+[I] 11-30 19:34:42 AuthManager: HWID silent login OK
+[I] 11-30 19:34:42 AuthManager: Sign in OK — felipe role=admin
+[I] 11-30 19:34:42 AuthManager: Profile realtime watch started for ab7ead08-515b-49cd-9dc1-3b45005ae801
+[I] 11-30 19:34:42 BadgerService: Realtime subscribed OK -- badger-svc-47c09384-537b-48dc-8e55-efc2f0243035 status=SUBSCRIBED
+[I] 11-30 20:05:58 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 11-30 20:05:58 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
+[W] 11-30 20:05:58 BadgerService: FGS microphone blocked � starting without mic FGS type
+[W] 11-30 20:05:58 AuthManager: JWT refresh failed: No refresh token found in current session
+[I] 11-30 20:05:58 AuthManager: Session expired — trying HWID silent login
+[I] 11-30 20:05:58 AuthManager: HWID silent login for felipe@badgerliquor.com
+[I] 11-30 20:05:58 BadgerService: Keepalive scheduled in 900s
+[I] 11-30 20:05:58 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 11-30 20:05:58 FCM: ?? FCM Token: dvTBy6v-SeeqNwaR4dsK...
+[E] 11-30 20:05:58 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 11-30 20:05:58 TTS: Engine initialized OK
+[I] 11-30 20:05:58 TTS: Speaking: Badger live monitoring active
+[I] 11-30 20:05:59 AuthManager: HWID silent login OK
+[I] 11-30 20:05:59 AuthManager: Sign in OK — felipe role=admin
+[I] 11-30 20:05:59 AuthManager: Profile realtime watch started for ab7ead08-515b-49cd-9dc1-3b45005ae801
+[I] 11-30 20:06:00 BadgerService: Realtime subscribed OK -- badger-svc-82f0e408-4b43-46fe-8d2b-975e63813f89 status=SUBSCRIBED
+[W] 11-30 20:08:03 BadgerService: TTS watchdog: engine unresponsive, reinitializing
+[I] 11-30 20:08:03 TTS: Engine initialized OK
+[I] 11-30 20:08:03 TTS: Speaking: Badger live monitoring active
+[I] 11-30 20:08:46 TTS: Speaking: Truck 119, Ready
+[I] 11-30 20:08:46 WatchNotif: ?? Notif ID: -658232631
+[I] 11-30 20:08:46 WatchNotif: ?? PUSHING NOTIF: Truck 119 - New ? Ready (tag=watch_truck_119)
+[I] 11-30 20:08:46 WatchNotif: ? Successfully sent to watch: Truck 119 - New ? Ready
+[I] 11-30 20:09:52 TTS: Speaking: Truck 130, Ready
+[I] 11-30 20:09:52 WatchNotif: ?? PUSHING NOTIF: Truck 130 - New ? Ready (tag=watch_truck_130)
+[I] 11-30 20:09:52 WatchNotif: ?? Notif ID: -658232578
+[I] 11-30 20:09:52 WatchNotif: ? Successfully sent to watch: Truck 130 - New ? Ready
+[I] 11-30 20:09:53 TTS: Speaking: Truck 148, Ready
+[I] 11-30 20:09:53 WatchNotif: ?? PUSHING NOTIF: Truck 148 - New ? Ready (tag=watch_truck_148)
+[I] 11-30 20:09:53 WatchNotif: ?? Notif ID: -658232539
+[I] 11-30 20:09:53 WatchNotif: ? Successfully sent to watch: Truck 148 - New ? Ready
+[I] 11-30 20:10:48 TTS: Speaking: Truck 152, Ready
+[I] 11-30 20:10:48 WatchNotif: ?? PUSHING NOTIF: Truck 152 - New ? Ready (tag=watch_truck_152)
+[I] 11-30 20:10:48 WatchNotif: ?? Notif ID: -658232514
+[I] 11-30 20:10:48 WatchNotif: ? Successfully sent to watch: Truck 152 - New ? Ready
+[I] 11-30 20:18:34 TTS: Speaking: Truck 188-1, In Door
+[I] 11-30 20:18:34 WatchNotif: ?? PUSHING NOTIF: Truck 188-1 - In Front ? In Door (tag=watch_truck_188-1)
+[I] 11-30 20:18:34 WatchNotif: ?? Notif ID: -1201156859
+[I] 11-30 20:18:34 WatchNotif: ? Successfully sent to watch: Truck 188-1 - In Front ? In Door
+[I] 11-30 20:20:58 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 11-30 20:20:58 BadgerService: Keepalive scheduled in 900s
