@@ -1,27 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-01 01:52:32 ===
-[I] 11-25 04:54:45 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 11-25 04:54:45 BadgerService: Keepalive scheduled in 900s
-[W] 11-25 04:54:45 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[W] 11-25 04:54:45 BadgerService: startRealtimeSync: in backoff for 6s more � skipping
-[I] 11-25 04:54:46 LogShipper: Shipped 315 log lines to badger-logs/android/samsung_sm-s921u.txt
-[E] 11-25 04:55:38 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #64 in 300s)
-[E] 11-25 04:55:38 BadgerService: Realtime: 64 consecutive failures � cooling down 5 min
-[E] 11-25 05:01:24 BadgerService: Realtime: 65 consecutive failures � cooling down 5 min
-[E] 11-25 05:01:24 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #65 in 300s)
-[E] 11-25 05:07:10 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #66 in 300s)
-[E] 11-25 05:07:10 BadgerService: Realtime: 66 consecutive failures � cooling down 5 min
-[I] 11-25 05:09:45 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 11-25 05:09:45 BadgerService: Keepalive scheduled in 900s
-[W] 11-25 05:09:45 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[W] 11-25 05:09:45 BadgerService: startRealtimeSync: in backoff for 145s more � skipping
-[I] 11-25 05:09:46 LogShipper: Shipped 326 log lines to badger-logs/android/samsung_sm-s921u.txt
-[E] 11-25 05:12:57 BadgerService: Realtime: 67 consecutive failures � cooling down 5 min
-[E] 11-25 05:12:57 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #67 in 300s)
-[E] 11-25 05:18:43 BadgerService: Realtime: 68 consecutive failures � cooling down 5 min
-[E] 11-25 05:18:43 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #68 in 300s)
-[E] 11-25 05:24:29 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #69 in 300s)
-[E] 11-25 05:24:29 BadgerService: Realtime: 69 consecutive failures � cooling down 5 min
-[I] 11-25 05:24:45 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+=== samsung SM-S921U | v216 | shipped 2026-12-01 02:07:32 ===
 [W] 11-25 05:24:45 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 11-25 05:24:45 BadgerService: startRealtimeSync: in backoff for 284s more � skipping
 [I] 11-25 05:24:45 BadgerService: Keepalive scheduled in 900s
@@ -499,3 +476,26 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-01 01:48:06 WatchNotif: ? Successfully sent to watch: Truck 262 - In Back ? In Front
 [I] 12-01 01:52:32 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-01 01:52:32 BadgerService: Keepalive scheduled in 900s
+[I] 12-01 01:52:34 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 12-01 01:53:45 TTS: Speaking: Truck 185, In Front
+[I] 12-01 01:53:45 WatchNotif: ?? PUSHING NOTIF: Truck 185 - Ready ? In Front (tag=watch_truck_185)
+[I] 12-01 01:53:45 WatchNotif: ?? Notif ID: -658232418
+[I] 12-01 01:53:45 WatchNotif: ? Successfully sent to watch: Truck 185 - Ready ? In Front
+[I] 12-01 01:54:05 TTS: Speaking: Truck 152, In Front
+[I] 12-01 01:54:05 WatchNotif: ?? PUSHING NOTIF: Truck 152 - Ready ? In Front (tag=watch_truck_152)
+[I] 12-01 01:54:05 WatchNotif: ?? Notif ID: -658232514
+[I] 12-01 01:54:05 WatchNotif: ? Successfully sent to watch: Truck 152 - Ready ? In Front
+[W] 12-01 01:55:52 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
+[W] 12-01 01:55:53 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-01 01:56:40 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
+[I] 12-01 01:56:52 BadgerService: Realtime subscribed OK -- badger-svc-e881324a-b04f-4e25-9549-5567baba738e status=SUBSCRIBED
+[I] 12-01 02:02:53 WatchNotif: ? Successfully sent to watch: Truck 263 - In Back ? In Front
+[I] 12-01 02:02:53 TTS: Speaking: Truck 263, In Front
+[I] 12-01 02:02:53 WatchNotif: ?? Notif ID: -658231521
+[I] 12-01 02:02:53 WatchNotif: ?? PUSHING NOTIF: Truck 263 - In Back ? In Front (tag=watch_truck_263)
+[I] 12-01 02:03:17 TTS: Speaking: Truck 130, In Front
+[I] 12-01 02:03:17 WatchNotif: ?? PUSHING NOTIF: Truck 130 - Ready ? In Front (tag=watch_truck_130)
+[I] 12-01 02:03:17 WatchNotif: ?? Notif ID: -658232578
+[I] 12-01 02:03:17 WatchNotif: ? Successfully sent to watch: Truck 130 - Ready ? In Front
+[I] 12-01 02:07:32 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-01 02:07:32 BadgerService: Keepalive scheduled in 900s
