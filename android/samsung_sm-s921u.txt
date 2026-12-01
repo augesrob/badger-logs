@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-11-30 23:50:58 ===
+=== samsung SM-S921U | v216 | shipped 2026-11-30 23:52:32 ===
 [E] 11-25 03:52:08 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #53 in 300s)
 [E] 11-25 03:52:08 BadgerService: Realtime: 53 consecutive failures � cooling down 5 min
 [I] 11-25 03:54:45 BadgerService: Keepalive alarm fired -- service alive, rescheduling
@@ -408,3 +408,8 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 11-30 23:36:00 LogShipper: Shipped 406 log lines to badger-logs/android/samsung_sm-s921u.txt
 [I] 11-30 23:50:58 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 11-30 23:50:58 BadgerService: Keepalive scheduled in 900s
+[I] 11-30 23:51:00 LogShipper: Shipped 409 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 11-30 23:52:27 BadgerService: onTaskRemoved -- rescheduling keepalive immediately
+[I] 11-30 23:52:27 BadgerService: Keepalive scheduled in 2s
+[I] 11-30 23:52:32 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 11-30 23:52:32 BadgerService: Keepalive scheduled in 900s
