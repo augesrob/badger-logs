@@ -1,11 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-01 02:22:32 ===
-[E] 11-25 05:47:34 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #73 in 300s)
-[E] 11-25 05:47:34 BadgerService: Realtime: 73 consecutive failures � cooling down 5 min
-[E] 11-25 05:53:21 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #74 in 300s)
-[E] 11-25 05:53:21 BadgerService: Realtime: 74 consecutive failures � cooling down 5 min
-[I] 11-25 05:54:45 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[W] 11-25 05:54:45 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[W] 11-25 05:54:45 BadgerService: startRealtimeSync: in backoff for 215s more � skipping
+=== samsung SM-S921U | v216 | shipped 2026-12-01 02:37:32 ===
 [I] 11-25 05:54:45 BadgerService: Keepalive scheduled in 900s
 [I] 11-25 05:54:47 LogShipper: Shipped 357 log lines to badger-logs/android/samsung_sm-s921u.txt
 [E] 11-25 05:59:07 BadgerService: Realtime: 75 consecutive failures � cooling down 5 min
@@ -499,3 +492,10 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-01 02:08:53 WatchNotif: ? Successfully sent to watch: Truck 187-2 - In Door ? On Route
 [I] 12-01 02:22:32 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-01 02:22:32 BadgerService: Keepalive scheduled in 900s
+[I] 12-01 02:22:34 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 12-01 02:32:23 TTS: Speaking: Truck 216, In Front
+[I] 12-01 02:32:23 WatchNotif: ?? PUSHING NOTIF: Truck 216 - Ready ? In Front (tag=watch_truck_216)
+[I] 12-01 02:32:23 WatchNotif: ?? Notif ID: -658231673
+[I] 12-01 02:32:23 WatchNotif: ? Successfully sent to watch: Truck 216 - Ready ? In Front
+[I] 12-01 02:37:32 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-01 02:37:32 BadgerService: Keepalive scheduled in 900s
