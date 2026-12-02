@@ -1,15 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-01 21:37:34 ===
-[I] 12-01 03:07:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-01 03:07:33 BadgerService: Keepalive scheduled in 900s
-[I] 12-01 03:07:34 LogShipper: Shipped 325 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-01 03:22:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-01 03:22:33 BadgerService: Keepalive scheduled in 900s
-[I] 12-01 03:22:35 LogShipper: Shipped 328 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-01 03:30:46 TTS: Speaking: Truck 257, Put Away
-[I] 12-01 03:30:46 WatchNotif: ?? Notif ID: -658231548
-[I] 12-01 03:30:46 WatchNotif: ?? PUSHING NOTIF: Truck 257 - In Door ? Put Away (tag=watch_truck_257)
-[I] 12-01 03:30:46 WatchNotif: ? Successfully sent to watch: Truck 257 - In Door ? Put Away
-[I] 12-01 03:30:58 TTS: Speaking: Truck 199, Put Away
+=== samsung SM-S921U | v216 | shipped 2026-12-01 21:52:34 ===
 [I] 12-01 03:30:58 WatchNotif: ?? PUSHING NOTIF: Truck 199 - In Door ? Put Away (tag=watch_truck_199)
 [I] 12-01 03:30:58 WatchNotif: ?? Notif ID: -658232383
 [I] 12-01 03:30:58 WatchNotif: ? Successfully sent to watch: Truck 199 - In Door ? Put Away
@@ -499,3 +488,14 @@
 [I] 12-01 21:37:34 BadgerService: Keepalive scheduled in 900s
 [W] 12-01 21:37:34 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-01 21:37:34 BadgerService: startRealtimeSync: in backoff for 150s more � skipping
+[I] 12-01 21:37:36 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-01 21:40:51 BadgerService: Realtime: 80 consecutive failures � cooling down 5 min
+[E] 12-01 21:40:51 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #80 in 300s)
+[E] 12-01 21:46:37 BadgerService: Realtime: 81 consecutive failures � cooling down 5 min
+[E] 12-01 21:46:37 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #81 in 300s)
+[E] 12-01 21:52:23 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #82 in 300s)
+[E] 12-01 21:52:23 BadgerService: Realtime: 82 consecutive failures � cooling down 5 min
+[I] 12-01 21:52:34 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-01 21:52:34 BadgerService: Keepalive scheduled in 900s
+[W] 12-01 21:52:34 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-01 21:52:34 BadgerService: startRealtimeSync: in backoff for 289s more � skipping
