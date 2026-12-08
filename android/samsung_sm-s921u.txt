@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-07 19:46:42 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-07 20:01:42 ===
 [I] 12-03 13:52:39 LogShipper: Shipped 305 log lines to badger-logs/android/samsung_sm-s921u.txt
 [W] 12-03 13:56:40 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
 [I] 12-03 14:07:36 BadgerService: Keepalive alarm fired -- service alive, rescheduling
@@ -459,3 +459,27 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-07 19:42:35 WatchNotif: ? Successfully sent to watch: Truck 224-2 - Transfer ? In Front
 [I] 12-07 19:46:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-07 19:46:42 BadgerService: Keepalive scheduled in 900s
+[I] 12-07 19:46:44 LogShipper: Shipped 460 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-07 19:53:29 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
+[W] 12-07 19:53:30 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-07 19:53:30 BadgerRepo: getLiveMovement FAILED: StandaloneCoroutine was cancelled
+[E] 12-07 19:54:17 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
+[I] 12-07 19:54:29 BadgerService: Realtime subscribed OK -- badger-svc-77cc343b-e3a8-4b48-996b-153a83bbf239 status=SUBSCRIBED
+[I] 12-07 20:00:34 TTS: Speaking: Truck 187-1, In Front
+[I] 12-07 20:00:34 WatchNotif: ?? PUSHING NOTIF: Truck 187-1 - Transfer ? In Front (tag=watch_truck_187-1)
+[I] 12-07 20:00:34 WatchNotif: ?? Notif ID: -1201157820
+[I] 12-07 20:00:34 WatchNotif: ? Successfully sent to watch: Truck 187-1 - Transfer ? In Front
+[I] 12-07 20:00:45 TTS: Speaking: Truck 231-2, In Front
+[I] 12-07 20:00:45 WatchNotif: ?? PUSHING NOTIF: Truck 231-2 - Transfer ? In Front (tag=watch_truck_231-2)
+[I] 12-07 20:00:45 WatchNotif: ?? Notif ID: -1200389019
+[I] 12-07 20:00:45 WatchNotif: ? Successfully sent to watch: Truck 231-2 - Transfer ? In Front
+[I] 12-07 20:00:46 TTS: Speaking: Truck 231-2, Transfer
+[I] 12-07 20:00:46 WatchNotif: ?? PUSHING NOTIF: Truck 231-2 - In Front ? Transfer (tag=watch_truck_231-2)
+[I] 12-07 20:00:46 WatchNotif: ?? Notif ID: -1200389019
+[I] 12-07 20:00:46 WatchNotif: ? Successfully sent to watch: Truck 231-2 - In Front ? Transfer
+[I] 12-07 20:00:53 TTS: Speaking: Truck 248-2, In Front
+[I] 12-07 20:00:53 WatchNotif: ?? PUSHING NOTIF: Truck 248-2 - Transfer ? In Front (tag=watch_truck_248-2)
+[I] 12-07 20:00:53 WatchNotif: ?? Notif ID: -1200352501
+[I] 12-07 20:00:53 WatchNotif: ? Successfully sent to watch: Truck 248-2 - Transfer ? In Front
+[I] 12-07 20:01:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-07 20:01:42 BadgerService: Keepalive scheduled in 900s
