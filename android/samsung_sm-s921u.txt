@@ -1,18 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-08 01:16:42 ===
-[W] 12-04 07:22:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-04 07:22:37 BadgerService: Keepalive scheduled in 900s
-[I] 12-04 07:22:40 LogShipper: Shipped 310 log lines to badger-logs/android/samsung_sm-s921u.txt
-[W] 12-04 07:23:49 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[W] 12-04 07:23:50 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
-[W] 12-04 07:26:12 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[I] 12-04 07:37:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[W] 12-04 07:37:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-04 07:37:37 BadgerService: Keepalive scheduled in 900s
-[I] 12-04 07:37:39 LogShipper: Shipped 317 log lines to badger-logs/android/samsung_sm-s921u.txt
-[W] 12-04 07:39:35 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[E] 12-04 07:39:35 BadgerService: Realtime: 160 consecutive failures � cooling down 5 min
-[E] 12-04 07:39:35 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname (retry #160 in 300s)
-[E] 12-04 07:39:35 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
+=== samsung SM-S921U | v216 | shipped 2026-12-08 01:31:42 ===
 [I] 12-04 07:52:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [W] 12-04 07:52:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-04 07:52:37 BadgerService: Keepalive scheduled in 900s
@@ -498,3 +484,18 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-08 01:16:37 WatchNotif: ? Successfully sent to watch: Truck 160 - In Door ? Put Away
 [I] 12-08 01:16:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-08 01:16:42 BadgerService: Keepalive scheduled in 900s
+[I] 12-08 01:16:44 LogShipper: Shipped 499 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 12-08 01:18:06 TTS: Speaking: Truck 194, In Door
+[I] 12-08 01:18:06 WatchNotif: ?? PUSHING NOTIF: Truck 194 - In Front ? In Door (tag=watch_truck_194)
+[I] 12-08 01:18:06 WatchNotif: ?? Notif ID: -658232388
+[I] 12-08 01:18:06 WatchNotif: ? Successfully sent to watch: Truck 194 - In Front ? In Door
+[I] 12-08 01:18:12 TTS: Speaking: Truck 241, Put Away
+[I] 12-08 01:18:12 WatchNotif: ?? PUSHING NOTIF: Truck 241 - In Door ? Put Away (tag=watch_truck_241)
+[I] 12-08 01:18:12 WatchNotif: ?? Notif ID: -658231585
+[I] 12-08 01:18:12 WatchNotif: ? Successfully sent to watch: Truck 241 - In Door ? Put Away
+[I] 12-08 01:18:17 TTS: Speaking: Truck 238, In Door
+[I] 12-08 01:18:17 WatchNotif: ?? PUSHING NOTIF: Truck 238 - In Front ? In Door (tag=watch_truck_238)
+[I] 12-08 01:18:17 WatchNotif: ?? Notif ID: -658231609
+[I] 12-08 01:18:17 WatchNotif: ? Successfully sent to watch: Truck 238 - In Front ? In Door
+[I] 12-08 01:31:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-08 01:31:42 BadgerService: Keepalive scheduled in 900s
