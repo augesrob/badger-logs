@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-08 03:46:42 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-08 04:01:42 ===
 [I] 12-07 21:31:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-07 21:31:42 BadgerService: Keepalive scheduled in 900s
 [I] 12-07 21:31:44 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
@@ -312,3 +312,12 @@
 [I] 12-08 03:31:44 LogShipper: Shipped 310 log lines to badger-logs/android/samsung_sm-s921u.txt
 [I] 12-08 03:46:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-08 03:46:42 BadgerService: Keepalive scheduled in 900s
+[I] 12-08 03:46:44 LogShipper: Shipped 313 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-08 03:52:42 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
+[E] 12-08 03:52:43 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
+[E] 12-08 03:52:43 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname (retry #1 in 10s)
+[W] 12-08 03:52:45 BadgerService: startRealtimeSync: in backoff for 8s more � skipping
+[W] 12-08 03:52:45 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[I] 12-08 03:52:55 BadgerService: Realtime subscribed OK -- badger-svc-ba76ee92-c3c4-42f7-a644-f93543f8789a status=SUBSCRIBED
+[I] 12-08 04:01:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-08 04:01:42 BadgerService: Keepalive scheduled in 900s
