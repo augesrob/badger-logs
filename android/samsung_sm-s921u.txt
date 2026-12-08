@@ -1,47 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-08 01:31:42 ===
-[I] 12-04 07:52:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[W] 12-04 07:52:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-04 07:52:37 BadgerService: Keepalive scheduled in 900s
-[I] 12-04 07:52:40 LogShipper: Shipped 325 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-04 08:07:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-04 08:07:37 BadgerService: Keepalive scheduled in 900s
-[W] 12-04 08:07:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-04 08:07:39 LogShipper: Shipped 329 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-04 08:22:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-04 08:22:37 BadgerService: Keepalive scheduled in 900s
-[W] 12-04 08:22:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-04 08:22:39 LogShipper: Shipped 333 log lines to badger-logs/android/samsung_sm-s921u.txt
-[W] 12-04 08:27:24 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
-[I] 12-07 17:16:41 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
-[I] 12-07 17:16:41 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
-[W] 12-07 17:16:41 BadgerService: FGS microphone blocked � starting without mic FGS type
-[I] 12-07 17:16:41 AuthManager: Session expired — trying HWID silent login
-[W] 12-07 17:16:41 AuthManager: JWT refresh failed: No refresh token found in current session
-[I] 12-07 17:16:41 AuthManager: HWID silent login for felipe@badgerliquor.com
-[I] 12-07 17:16:41 BadgerService: Keepalive scheduled in 900s
-[I] 12-07 17:16:41 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
-[I] 12-07 17:16:41 FCM: ?? FCM Token: dvTBy6v-SeeqNwaR4dsK...
-[E] 12-07 17:16:41 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
-Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
-
-[I] 12-07 17:16:42 TTS: Engine initialized OK
-[I] 12-07 17:16:42 TTS: Speaking: Badger live monitoring active
-[I] 12-07 17:16:43 AuthManager: HWID silent login OK
-[I] 12-07 17:16:43 AuthManager: Profile realtime watch started for ab7ead08-515b-49cd-9dc1-3b45005ae801
-[I] 12-07 17:16:43 AuthManager: Sign in OK — felipe role=admin
-[W] 12-07 17:16:43 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[E] 12-07 17:16:43 BadgerRepo: getLoadingDoors FAILED: StandaloneCoroutine was cancelled
-[I] 12-07 17:16:44 BadgerService: Realtime subscribed OK -- badger-svc-6b4803a1-d096-477d-804d-57f52f7976df status=SUBSCRIBED
-[I] 12-07 17:17:36 TTS: Speaking: Preshift updated
-[I] 12-07 17:17:38 TTS: Speaking: Preshift updated
-[I] 12-07 17:17:55 TTS: Speaking: Preshift updated
-[I] 12-07 17:18:19 TTS: Speaking: Preshift updated
-[I] 12-07 17:18:20 TTS: Speaking: Preshift updated
-[I] 12-07 17:18:26 TTS: Speaking: Preshift updated
-[I] 12-07 17:18:30 TTS: Speaking: Preshift updated
-[I] 12-07 17:18:38 TTS: Speaking: Preshift updated
-[I] 12-07 17:18:41 TTS: Speaking: Preshift updated
-[I] 12-07 17:18:51 TTS: Speaking: Preshift updated
+=== samsung SM-S921U | v216 | shipped 2026-12-08 01:46:42 ===
 [I] 12-07 17:18:59 TTS: Speaking: Preshift updated
 [I] 12-07 17:19:03 TTS: Speaking: Preshift updated
 [I] 12-07 17:19:13 TTS: Speaking: Preshift updated
@@ -499,3 +456,46 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-08 01:18:17 WatchNotif: ? Successfully sent to watch: Truck 238 - In Front ? In Door
 [I] 12-08 01:31:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-08 01:31:42 BadgerService: Keepalive scheduled in 900s
+[I] 12-08 01:31:44 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 12-08 01:32:02 TTS: Speaking: Truck 213, In Door
+[I] 12-08 01:32:02 WatchNotif: ?? Notif ID: -658231676
+[I] 12-08 01:32:02 WatchNotif: ?? PUSHING NOTIF: Truck 213 - In Front ? In Door (tag=watch_truck_213)
+[I] 12-08 01:32:02 WatchNotif: ? Successfully sent to watch: Truck 213 - In Front ? In Door
+[I] 12-08 01:33:10 TTS: Speaking: Truck 220, Put Away
+[I] 12-08 01:33:10 WatchNotif: ?? PUSHING NOTIF: Truck 220 - In Door ? Put Away (tag=watch_truck_220)
+[I] 12-08 01:33:10 WatchNotif: ?? Notif ID: -658231648
+[I] 12-08 01:33:10 WatchNotif: ? Successfully sent to watch: Truck 220 - In Door ? Put Away
+[I] 12-08 01:33:20 TTS: Speaking: Truck 163, Put Away
+[I] 12-08 01:33:20 WatchNotif: ?? PUSHING NOTIF: Truck 163 - In Door ? Put Away (tag=watch_truck_163)
+[I] 12-08 01:33:20 WatchNotif: ?? Notif ID: -658232482
+[I] 12-08 01:33:20 WatchNotif: ? Successfully sent to watch: Truck 163 - In Door ? Put Away
+[I] 12-08 01:35:27 TTS: Speaking: Truck 246, Put Away
+[I] 12-08 01:35:28 WatchNotif: ?? PUSHING NOTIF: Truck 246 - In Door ? Put Away (tag=watch_truck_246)
+[I] 12-08 01:35:28 WatchNotif: ?? Notif ID: -658231580
+[I] 12-08 01:35:28 WatchNotif: ? Successfully sent to watch: Truck 246 - In Door ? Put Away
+[I] 12-08 01:35:33 TTS: Speaking: Truck 244, In Door
+[I] 12-08 01:35:33 WatchNotif: ?? PUSHING NOTIF: Truck 244 - In Front ? In Door (tag=watch_truck_244)
+[I] 12-08 01:35:33 WatchNotif: ?? Notif ID: -658231582
+[I] 12-08 01:35:33 WatchNotif: ? Successfully sent to watch: Truck 244 - In Front ? In Door
+[I] 12-08 01:39:42 TTS: Speaking: Truck 244, Put Away
+[I] 12-08 01:39:42 WatchNotif: ?? PUSHING NOTIF: Truck 244 - In Door ? Put Away (tag=watch_truck_244)
+[I] 12-08 01:39:42 WatchNotif: ?? Notif ID: -658231582
+[I] 12-08 01:39:42 WatchNotif: ? Successfully sent to watch: Truck 244 - In Door ? Put Away
+[I] 12-08 01:39:46 TTS: Speaking: Truck 257, In Door
+[I] 12-08 01:39:46 WatchNotif: ?? Notif ID: -658231548
+[I] 12-08 01:39:46 WatchNotif: ?? PUSHING NOTIF: Truck 257 - In Front ? In Door (tag=watch_truck_257)
+[I] 12-08 01:39:46 WatchNotif: ? Successfully sent to watch: Truck 257 - In Front ? In Door
+[I] 12-08 01:39:51 TTS: Speaking: Truck 262, In Front
+[I] 12-08 01:39:51 WatchNotif: ?? PUSHING NOTIF: Truck 262 - In Back ? In Front (tag=watch_truck_262)
+[I] 12-08 01:39:51 WatchNotif: ?? Notif ID: -658231522
+[I] 12-08 01:39:51 WatchNotif: ? Successfully sent to watch: Truck 262 - In Back ? In Front
+[I] 12-08 01:45:51 TTS: Speaking: Truck 263, In Door
+[I] 12-08 01:45:51 WatchNotif: ?? PUSHING NOTIF: Truck 263 - In Front ? In Door (tag=watch_truck_263)
+[I] 12-08 01:45:51 WatchNotif: ?? Notif ID: -658231521
+[I] 12-08 01:45:51 WatchNotif: ? Successfully sent to watch: Truck 263 - In Front ? In Door
+[I] 12-08 01:45:54 TTS: Speaking: Truck 261, Put Away
+[I] 12-08 01:45:54 WatchNotif: ?? PUSHING NOTIF: Truck 261 - In Door ? Put Away (tag=watch_truck_261)
+[I] 12-08 01:45:54 WatchNotif: ?? Notif ID: -658231523
+[I] 12-08 01:45:54 WatchNotif: ? Successfully sent to watch: Truck 261 - In Door ? Put Away
+[I] 12-08 01:46:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-08 01:46:42 BadgerService: Keepalive scheduled in 900s
