@@ -1,37 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-07 21:16:42 ===
-[W] 12-03 18:26:15 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[W] 12-03 18:36:53 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[I] 12-03 18:37:36 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-03 18:37:36 BadgerService: Keepalive scheduled in 900s
-[W] 12-03 18:37:36 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-03 18:37:39 LogShipper: Shipped 389 log lines to badger-logs/android/samsung_sm-s921u.txt
-[W] 12-03 18:43:08 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[W] 12-03 18:48:31 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[W] 12-03 18:49:39 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
-[I] 12-03 18:52:36 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[W] 12-03 18:52:36 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-03 18:52:36 BadgerService: Keepalive scheduled in 900s
-[I] 12-03 18:52:39 LogShipper: Shipped 396 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-03 19:07:36 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-03 19:07:36 BadgerService: Keepalive scheduled in 900s
-[W] 12-03 19:07:36 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-03 19:07:38 LogShipper: Shipped 400 log lines to badger-logs/android/samsung_sm-s921u.txt
-[W] 12-03 19:19:48 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
-[I] 12-03 19:22:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-03 19:22:37 BadgerService: Keepalive scheduled in 900s
-[W] 12-03 19:22:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-03 19:22:39 LogShipper: Shipped 405 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-03 19:37:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-03 19:37:37 BadgerService: Keepalive scheduled in 900s
-[W] 12-03 19:37:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-03 19:37:38 LogShipper: Shipped 409 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-03 19:52:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-03 19:52:37 BadgerService: Keepalive scheduled in 900s
-[W] 12-03 19:52:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-03 19:52:38 LogShipper: Shipped 412 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-03 20:07:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-03 20:07:37 BadgerService: Keepalive scheduled in 900s
-[W] 12-03 20:07:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+=== samsung SM-S921U | v216 | shipped 2026-12-07 21:31:42 ===
 [I] 12-03 20:07:39 LogShipper: Shipped 417 log lines to badger-logs/android/samsung_sm-s921u.txt
 [W] 12-03 20:22:08 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
 [I] 12-03 20:22:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
@@ -499,3 +466,36 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-07 21:13:26 WatchNotif: ? Successfully sent to watch: Truck 220 - Ready ? In Front
 [I] 12-07 21:16:42 BadgerService: Keepalive scheduled in 900s
 [I] 12-07 21:16:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-07 21:16:44 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 12-07 21:17:23 TTS: Speaking: Truck 244, In Front
+[I] 12-07 21:17:23 WatchNotif: ?? PUSHING NOTIF: Truck 244 - Ready ? In Front (tag=watch_truck_244)
+[I] 12-07 21:17:23 WatchNotif: ?? Notif ID: -658231582
+[I] 12-07 21:17:23 WatchNotif: ? Successfully sent to watch: Truck 244 - Ready ? In Front
+[W] 12-07 21:18:25 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[E] 12-07 21:18:28 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Failed to connect to vjmvuqunedyuovtqtotj.supabase.co/172.64.149.246:443 (retry #1 in 10s)
+[E] 12-07 21:18:28 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Failed to connect to vjmvuqunedyuovtqtotj.supabase.co/172.64.149.246:443
+[W] 12-07 21:18:30 BadgerService: startRealtimeSync: in backoff for 8s more � skipping
+[W] 12-07 21:18:30 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[I] 12-07 21:18:40 BadgerService: Realtime subscribed OK -- badger-svc-8bca2db5-e08a-4061-9eff-1afc18d2bfb6 status=SUBSCRIBED
+[I] 12-07 21:18:45 TTS: Speaking: Truck 148, In Front
+[I] 12-07 21:18:45 WatchNotif: ?? PUSHING NOTIF: Truck 148 - Ready ? In Front (tag=watch_truck_148)
+[I] 12-07 21:18:45 WatchNotif: ?? Notif ID: -658232539
+[I] 12-07 21:18:45 WatchNotif: ? Successfully sent to watch: Truck 148 - Ready ? In Front
+[I] 12-07 21:20:19 TTS: Speaking: Truck 213, In Front
+[I] 12-07 21:20:19 WatchNotif: ?? Notif ID: -658231676
+[I] 12-07 21:20:19 WatchNotif: ?? PUSHING NOTIF: Truck 213 - Ready ? In Front (tag=watch_truck_213)
+[I] 12-07 21:20:19 WatchNotif: ? Successfully sent to watch: Truck 213 - Ready ? In Front
+[I] 12-07 21:22:21 TTS: Speaking: Truck 230, In Front
+[I] 12-07 21:22:21 WatchNotif: ?? PUSHING NOTIF: Truck 230 - In Back ? In Front (tag=watch_truck_230)
+[I] 12-07 21:22:21 WatchNotif: ?? Notif ID: -658231617
+[I] 12-07 21:22:21 WatchNotif: ? Successfully sent to watch: Truck 230 - In Back ? In Front
+[I] 12-07 21:22:29 TTS: Speaking: Truck 256, In Front
+[I] 12-07 21:22:29 WatchNotif: ?? PUSHING NOTIF: Truck 256 - Ready ? In Front (tag=watch_truck_256)
+[I] 12-07 21:22:29 WatchNotif: ?? Notif ID: -658231549
+[I] 12-07 21:22:29 WatchNotif: ? Successfully sent to watch: Truck 256 - Ready ? In Front
+[I] 12-07 21:22:57 TTS: Speaking: Truck 163, In Front
+[I] 12-07 21:22:57 WatchNotif: ?? PUSHING NOTIF: Truck 163 - Ready ? In Front (tag=watch_truck_163)
+[I] 12-07 21:22:57 WatchNotif: ?? Notif ID: -658232482
+[I] 12-07 21:22:57 WatchNotif: ? Successfully sent to watch: Truck 163 - Ready ? In Front
+[I] 12-07 21:31:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-07 21:31:42 BadgerService: Keepalive scheduled in 900s
