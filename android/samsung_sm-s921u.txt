@@ -1,16 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-08 18:16:43 ===
-[I] 12-07 23:16:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-07 23:16:42 BadgerService: Keepalive scheduled in 900s
-[I] 12-07 23:16:44 LogShipper: Shipped 351 log lines to badger-logs/android/samsung_sm-s921u.txt
-[W] 12-07 23:17:29 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
-[W] 12-07 23:17:30 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[E] 12-07 23:18:17 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
-[I] 12-07 23:18:29 BadgerService: Realtime subscribed OK -- badger-svc-e794dd38-23aa-409e-bf0c-508f944b61e4 status=SUBSCRIBED
-[I] 12-07 23:31:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-07 23:31:42 BadgerService: Keepalive scheduled in 900s
-[I] 12-07 23:31:44 LogShipper: Shipped 358 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-07 23:37:13 TTS: Speaking: Truck 186-1, 9
-[I] 12-07 23:37:13 WatchNotif: ?? PUSHING NOTIF: Truck 186-1 - In Door ? 9 (tag=watch_truck_186-1)
+=== samsung SM-S921U | v216 | shipped 2026-12-08 18:31:43 ===
 [I] 12-07 23:37:13 WatchNotif: ?? Notif ID: -1201158781
 [I] 12-07 23:37:13 WatchNotif: ? Successfully sent to watch: Truck 186-1 - In Door ? 9
 [I] 12-07 23:37:23 TTS: Speaking: Truck 240, In Door
@@ -499,3 +487,15 @@
 [I] 12-08 18:10:42 TTS: Speaking: Preshift updated
 [I] 12-08 18:16:43 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-08 18:16:43 BadgerService: Keepalive scheduled in 900s
+[I] 12-08 18:16:45 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-08 18:23:17 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[E] 12-08 18:23:27 BadgerService: Realtime setup error: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms] (retry #1 in 10s)
+[E] 12-08 18:23:27 BadgerRepo: getLiveMovement FAILED: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms]
+[I] 12-08 18:23:41 BadgerService: Realtime subscribed OK -- badger-svc-85c131fc-5ef4-4a4c-b0ef-dfc4d251ac3f status=SUBSCRIBED
+[W] 12-08 18:24:38 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[W] 12-08 18:24:44 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-08 18:24:44 BadgerRepo: getLiveMovement FAILED: StandaloneCoroutine was cancelled
+[E] 12-08 18:25:30 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
+[I] 12-08 18:25:43 BadgerService: Realtime subscribed OK -- badger-svc-cdca5ec1-0ebd-43bc-8486-231e3e5a51a4 status=SUBSCRIBED
+[I] 12-08 18:31:43 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-08 18:31:43 BadgerService: Keepalive scheduled in 900s
