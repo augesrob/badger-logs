@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-09 04:31:43 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-09 04:46:43 ===
 [I] 12-08 02:25:24 WatchNotif: ? Successfully sent to watch: Truck 216 - In Front ? In Door
 [I] 12-08 02:31:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-08 02:31:42 BadgerService: Keepalive scheduled in 900s
@@ -430,3 +430,10 @@
 [I] 12-09 04:16:46 LogShipper: Shipped 428 log lines to badger-logs/android/samsung_sm-s921u.txt
 [I] 12-09 04:31:43 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-09 04:31:43 BadgerService: Keepalive scheduled in 900s
+[I] 12-09 04:31:46 LogShipper: Shipped 431 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-09 04:40:58 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[E] 12-09 04:41:09 BadgerService: Realtime setup error: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms] (retry #1 in 10s)
+[E] 12-09 04:41:09 BadgerRepo: getLiveMovement FAILED: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms]
+[I] 12-09 04:41:21 BadgerService: Realtime subscribed OK -- badger-svc-b595e3a5-9042-4e2a-a29b-acab55fa8a2d status=SUBSCRIBED
+[I] 12-09 04:46:43 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-09 04:46:43 BadgerService: Keepalive scheduled in 900s
