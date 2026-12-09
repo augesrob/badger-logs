@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-09 03:16:43 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-09 03:31:43 ===
 [I] 12-08 02:25:24 WatchNotif: ? Successfully sent to watch: Truck 216 - In Front ? In Door
 [I] 12-08 02:31:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-08 02:31:42 BadgerService: Keepalive scheduled in 900s
@@ -409,3 +409,12 @@
 [I] 12-09 03:01:46 LogShipper: Shipped 407 log lines to badger-logs/android/samsung_sm-s921u.txt
 [I] 12-09 03:16:43 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-09 03:16:43 BadgerService: Keepalive scheduled in 900s
+[I] 12-09 03:16:45 LogShipper: Shipped 410 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-09 03:18:44 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[E] 12-09 03:18:49 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
+[E] 12-09 03:18:49 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname (retry #1 in 10s)
+[W] 12-09 03:18:51 BadgerService: startRealtimeSync: in backoff for 8s more � skipping
+[W] 12-09 03:18:51 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[I] 12-09 03:19:01 BadgerService: Realtime subscribed OK -- badger-svc-61ba77eb-9bb5-45d9-a32e-17c23e01480f status=SUBSCRIBED
+[I] 12-09 03:31:43 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-09 03:31:43 BadgerService: Keepalive scheduled in 900s
