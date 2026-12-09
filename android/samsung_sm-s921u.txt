@@ -1,11 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-09 08:31:44 ===
-[I] 12-08 03:31:42 BadgerService: Keepalive scheduled in 900s
-[I] 12-08 03:31:44 LogShipper: Shipped 310 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-08 03:46:42 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-08 03:46:42 BadgerService: Keepalive scheduled in 900s
-[I] 12-08 03:46:44 LogShipper: Shipped 313 log lines to badger-logs/android/samsung_sm-s921u.txt
-[W] 12-08 03:52:42 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
-[E] 12-08 03:52:43 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
+=== samsung SM-S921U | v216 | shipped 2026-12-09 08:46:44 ===
 [E] 12-08 03:52:43 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname (retry #1 in 10s)
 [W] 12-08 03:52:45 BadgerService: startRealtimeSync: in backoff for 8s more � skipping
 [W] 12-08 03:52:45 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
@@ -499,3 +492,10 @@
 [I] 12-09 08:16:47 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
 [I] 12-09 08:31:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-09 08:31:44 BadgerService: Keepalive scheduled in 900s
+[I] 12-09 08:31:47 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-09 08:43:37 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
+[W] 12-09 08:43:39 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-09 08:44:26 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
+[I] 12-09 08:44:39 BadgerService: Realtime subscribed OK -- badger-svc-fefb1405-d8d5-4dad-9a0e-f36977b0c39f status=SUBSCRIBED
+[I] 12-09 08:46:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-09 08:46:44 BadgerService: Keepalive scheduled in 900s
