@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-09 20:31:44 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-09 20:46:44 ===
 [I] 12-09 11:09:49 TTS: Engine initialized OK
 [I] 12-09 11:09:49 TTS: Speaking: Badger live monitoring active
 [I] 12-09 11:16:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
@@ -367,3 +367,18 @@
 [W] 12-09 20:31:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-09 20:31:44 BadgerService: startRealtimeSync: in backoff for 86s more � skipping
 [I] 12-09 20:31:44 BadgerService: Keepalive scheduled in 900s
+[I] 12-09 20:31:46 LogShipper: Shipped 368 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-09 20:33:58 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #81 in 300s)
+[E] 12-09 20:33:58 BadgerService: Realtime: 81 consecutive failures � cooling down 5 min
+[E] 12-09 20:39:44 BadgerService: Realtime: 82 consecutive failures � cooling down 5 min
+[E] 12-09 20:39:44 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #82 in 300s)
+[W] 12-09 20:41:17 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-09 20:41:17 BadgerService: startRealtimeSync: in backoff for 206s more � skipping
+[E] 12-09 20:45:30 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #83 in 300s)
+[E] 12-09 20:45:30 BadgerService: Realtime: 83 consecutive failures � cooling down 5 min
+[W] 12-09 20:45:58 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-09 20:45:58 BadgerService: startRealtimeSync: in backoff for 272s more � skipping
+[I] 12-09 20:46:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[W] 12-09 20:46:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-09 20:46:44 BadgerService: startRealtimeSync: in backoff for 226s more � skipping
+[I] 12-09 20:46:44 BadgerService: Keepalive scheduled in 900s
