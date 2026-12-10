@@ -1,12 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-09 23:01:44 ===
-[I] 12-09 11:09:49 TTS: Engine initialized OK
-[I] 12-09 11:09:49 TTS: Speaking: Badger live monitoring active
-[I] 12-09 11:16:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-09 11:16:44 BadgerService: Keepalive scheduled in 900s
-[I] 12-09 11:16:47 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-09 11:31:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-09 11:31:44 BadgerService: Keepalive scheduled in 900s
-[I] 12-09 11:31:46 LogShipper: Shipped 280 log lines to badger-logs/android/samsung_sm-s921u.txt
+=== samsung SM-S921U | v216 | shipped 2026-12-09 23:16:44 ===
 [I] 12-09 11:46:44 BadgerService: Keepalive scheduled in 900s
 [I] 12-09 11:46:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-09 11:46:46 LogShipper: Shipped 283 log lines to badger-logs/android/samsung_sm-s921u.txt
@@ -492,3 +484,18 @@
 [I] 12-09 23:01:44 BadgerService: Keepalive scheduled in 900s
 [W] 12-09 23:01:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-09 23:01:44 BadgerService: startRealtimeSync: in backoff for 8s more � skipping
+[E] 12-09 23:02:00 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Software caused connection abort (retry #107 in 300s)
+[E] 12-09 23:02:00 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Software caused connection abort
+[E] 12-09 23:02:00 BadgerService: Realtime: 107 consecutive failures � cooling down 5 min
+[W] 12-09 23:02:02 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-09 23:02:02 BadgerService: startRealtimeSync: in backoff for 298s more � skipping
+[E] 12-09 23:07:46 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #108 in 300s)
+[E] 12-09 23:07:46 BadgerService: Realtime: 108 consecutive failures � cooling down 5 min
+[W] 12-09 23:12:45 BadgerService: startRealtimeSync: in backoff for 1s more � skipping
+[W] 12-09 23:12:45 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-09 23:13:36 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #109 in 300s)
+[E] 12-09 23:13:36 BadgerService: Realtime: 109 consecutive failures � cooling down 5 min
+[I] 12-09 23:16:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-09 23:16:44 BadgerService: Keepalive scheduled in 900s
+[W] 12-09 23:16:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-09 23:16:44 BadgerService: startRealtimeSync: in backoff for 111s more � skipping
