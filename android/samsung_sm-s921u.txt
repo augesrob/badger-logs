@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-09 21:01:44 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-09 21:16:44 ===
 [I] 12-09 11:09:49 TTS: Engine initialized OK
 [I] 12-09 11:09:49 TTS: Speaking: Badger live monitoring active
 [I] 12-09 11:16:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
@@ -393,3 +393,17 @@
 [I] 12-09 21:01:44 BadgerService: Keepalive scheduled in 900s
 [W] 12-09 21:01:44 BadgerService: startRealtimeSync: in backoff for 18s more � skipping
 [W] 12-09 21:01:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-09 21:01:46 LogShipper: Shipped 394 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-09 21:02:50 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #86 in 300s)
+[E] 12-09 21:02:50 BadgerService: Realtime: 86 consecutive failures � cooling down 5 min
+[E] 12-09 21:08:36 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #87 in 300s)
+[E] 12-09 21:08:36 BadgerService: Realtime: 87 consecutive failures � cooling down 5 min
+[E] 12-09 21:13:44 BadgerRepo: getLoadingDoors FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/loading_doors?order=sort_order.asc.nullslast&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
+[E] 12-09 21:13:44 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/loading_doors?order=sort_order.asc.nullslast&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname (retry #88 in 300s)
+[E] 12-09 21:13:44 BadgerService: Realtime: 88 consecutive failures � cooling down 5 min
+[W] 12-09 21:13:46 BadgerService: startRealtimeSync: in backoff for 298s more � skipping
+[W] 12-09 21:13:46 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[I] 12-09 21:16:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-09 21:16:44 BadgerService: Keepalive scheduled in 900s
+[W] 12-09 21:16:44 BadgerService: startRealtimeSync: in backoff for 120s more � skipping
+[W] 12-09 21:16:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
