@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-09 21:16:44 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-09 21:31:44 ===
 [I] 12-09 11:09:49 TTS: Engine initialized OK
 [I] 12-09 11:09:49 TTS: Speaking: Badger live monitoring active
 [I] 12-09 11:16:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
@@ -407,3 +407,18 @@
 [I] 12-09 21:16:44 BadgerService: Keepalive scheduled in 900s
 [W] 12-09 21:16:44 BadgerService: startRealtimeSync: in backoff for 120s more � skipping
 [W] 12-09 21:16:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-09 21:16:47 LogShipper: Shipped 408 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-09 21:19:31 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #89 in 300s)
+[E] 12-09 21:19:31 BadgerService: Realtime: 89 consecutive failures � cooling down 5 min
+[W] 12-09 21:21:48 BadgerService: startRealtimeSync: in backoff for 162s more � skipping
+[W] 12-09 21:21:48 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-09 21:24:29 BadgerService: startRealtimeSync: in backoff for 1s more � skipping
+[W] 12-09 21:24:29 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-09 21:25:18 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #90 in 300s)
+[E] 12-09 21:25:18 BadgerService: Realtime: 90 consecutive failures � cooling down 5 min
+[E] 12-09 21:31:04 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #91 in 300s)
+[E] 12-09 21:31:04 BadgerService: Realtime: 91 consecutive failures � cooling down 5 min
+[I] 12-09 21:31:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-09 21:31:44 BadgerService: Keepalive scheduled in 900s
+[W] 12-09 21:31:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-09 21:31:44 BadgerService: startRealtimeSync: in backoff for 259s more � skipping
