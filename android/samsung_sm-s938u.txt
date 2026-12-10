@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-05 09:10:34 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-10 10:38:37 ===
 [I] 11-20 06:29:01 LogShipper: Shipped 426 log lines to badger-logs/android/samsung_sm-s938u.txt
 [E] 11-20 06:33:14 BadgerService: Realtime: 38 consecutive failures � cooling down 5 min
 [E] 11-20 06:33:14 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #38 in 300s)
@@ -167,3 +167,33 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-05 08:55:35 LogShipper: Shipped 165 log lines to badger-logs/android/samsung_sm-s938u.txt
 [I] 12-05 09:10:34 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-05 09:10:34 BadgerService: Keepalive scheduled in 900s
+[I] 12-05 09:10:36 LogShipper: Shipped 168 log lines to badger-logs/android/samsung_sm-s938u.txt
+[I] 12-05 09:24:55 AppUpdater: Checking via website (current=216)
+[I] 12-05 09:24:56 AppUpdater: Checking via website (current=0)
+[I] 12-05 09:24:56 AppUpdater: Update found via website: access-v216
+[I] 12-05 09:24:56 AppUpdater: Checking via GitHub direct (current=216)
+[I] 12-05 09:24:56 AppUpdater: Up to date via website (current=216 latest=216)
+[I] 12-05 09:24:58 AppUpdater: Up to date via GitHub (current=216 latest=216)
+[I] 12-05 09:25:01 BadgerService: User explicitly stopped service -- keepalive cancelled
+[I] 12-10 10:23:37 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-10 10:23:37 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
+[W] 12-10 10:23:37 BadgerService: FGS microphone blocked � starting without mic FGS type
+[W] 12-10 10:23:37 AuthManager: JWT refresh failed: No refresh token found in current session
+[I] 12-10 10:23:37 AuthManager: Session expired — trying HWID silent login
+[I] 12-10 10:23:37 BadgerService: Keepalive scheduled in 900s
+[I] 12-10 10:23:37 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-10 10:23:37 AuthManager: HWID silent login for rfa1991@gmail.com
+[I] 12-10 10:23:37 FCM: ?? FCM Token: el5vhD6iTICzS-Ij5-JN...
+[E] 12-10 10:23:37 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 12-10 10:23:38 TTS: Engine initialized OK
+[I] 12-10 10:23:38 TTS: Speaking: Badger live monitoring active
+[W] 12-10 10:23:38 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-10 10:23:38 BadgerRepo: getLoadingDoors FAILED: StandaloneCoroutine was cancelled
+[I] 12-10 10:23:39 AuthManager: Sign in OK — augesrob role=admin
+[I] 12-10 10:23:39 AuthManager: Profile realtime watch started for 1520c91a-f7ef-4a96-946b-31c18015a0c3
+[I] 12-10 10:23:39 AuthManager: HWID silent login OK
+[I] 12-10 10:23:40 BadgerService: Realtime subscribed OK -- badger-svc-5e615c91-fb11-4c2c-90d5-0828d9fd9916 status=SUBSCRIBED
+[I] 12-10 10:38:37 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-10 10:38:37 BadgerService: Keepalive scheduled in 900s
