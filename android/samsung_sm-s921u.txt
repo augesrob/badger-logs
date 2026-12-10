@@ -1,17 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-09 18:16:44 ===
-[I] 12-08 21:04:22 TTS: Speaking: Truck 248-1, On Route
-[I] 12-08 21:04:22 WatchNotif: ?? Notif ID: -1200352502
-[I] 12-08 21:04:22 WatchNotif: ?? PUSHING NOTIF: Truck 248-1 - In Door ? On Route (tag=watch_truck_248-1)
-[I] 12-08 21:04:22 WatchNotif: ? Successfully sent to watch: Truck 248-1 - In Door ? On Route
-[I] 12-08 21:12:45 TTS: Speaking: Truck 231-1, 11
-[I] 12-08 21:12:45 WatchNotif: ?? PUSHING NOTIF: Truck 231-1 - In Door ? 11 (tag=watch_truck_231-1)
-[I] 12-08 21:12:45 WatchNotif: ?? Notif ID: -1200389020
-[I] 12-08 21:12:45 WatchNotif: ? Successfully sent to watch: Truck 231-1 - In Door ? 11
-[W] 12-08 21:15:59 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
-[W] 12-08 21:16:00 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[I] 12-08 21:16:43 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[W] 12-08 21:16:43 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-08 21:16:43 BadgerService: Keepalive scheduled in 900s
+=== samsung SM-S921U | v216 | shipped 2026-12-09 18:31:44 ===
 [I] 12-08 21:16:45 BadgerService: Realtime subscribed OK -- badger-svc-0d444c6d-203d-40b6-9118-359281a55ebe status=SUBSCRIBED
 [I] 12-08 21:16:46 LogShipper: Shipped 320 log lines to badger-logs/android/samsung_sm-s921u.txt
 [I] 12-08 21:26:29 TTS: Speaking: Truck 224-1, On Route
@@ -499,3 +486,16 @@
 [I] 12-09 18:16:44 BadgerService: Keepalive scheduled in 900s
 [W] 12-09 18:16:44 BadgerService: startRealtimeSync: in backoff for 209s more � skipping
 [W] 12-09 18:16:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-09 18:16:47 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-09 18:21:01 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #58 in 300s)
+[E] 12-09 18:21:01 BadgerService: Realtime: 58 consecutive failures � cooling down 5 min
+[W] 12-09 18:23:21 BadgerService: startRealtimeSync: in backoff for 159s more � skipping
+[W] 12-09 18:23:21 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-09 18:23:23 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-09 18:23:23 BadgerService: startRealtimeSync: in backoff for 157s more � skipping
+[E] 12-09 18:26:47 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #59 in 300s)
+[E] 12-09 18:26:47 BadgerService: Realtime: 59 consecutive failures � cooling down 5 min
+[I] 12-09 18:31:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[W] 12-09 18:31:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-09 18:31:44 BadgerService: startRealtimeSync: in backoff for 2s more � skipping
+[I] 12-09 18:31:44 BadgerService: Keepalive scheduled in 900s
