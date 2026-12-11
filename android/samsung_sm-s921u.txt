@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-10 17:46:46 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-10 18:01:46 ===
 [W] 12-09 15:46:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-09 15:46:44 BadgerService: Keepalive scheduled in 900s
 [W] 12-09 15:46:44 BadgerService: startRealtimeSync: in backoff for 145s more � skipping
@@ -435,3 +435,12 @@
 [I] 12-10 17:46:46 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [W] 12-10 17:46:46 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-10 17:46:46 BadgerService: Keepalive scheduled in 900s
+[I] 12-10 17:46:48 LogShipper: Shipped 436 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-10 18:01:34 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-10 18:01:35 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
+[E] 12-10 18:01:35 BadgerService: Realtime: 112 consecutive failures � cooling down 5 min
+[E] 12-10 18:01:35 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname (retry #112 in 300s)
+[I] 12-10 18:01:46 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-10 18:01:46 BadgerService: Keepalive scheduled in 900s
+[W] 12-10 18:01:46 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-10 18:01:46 BadgerService: startRealtimeSync: in backoff for 289s more � skipping
