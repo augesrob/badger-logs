@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-14 21:27:51 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-14 21:42:51 ===
 [W] 12-09 15:46:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-09 15:46:44 BadgerService: Keepalive scheduled in 900s
 [W] 12-09 15:46:44 BadgerService: startRealtimeSync: in backoff for 145s more � skipping
@@ -481,3 +481,16 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-14 21:12:53 LogShipper: Shipped 479 log lines to badger-logs/android/samsung_sm-s921u.txt
 [I] 12-14 21:27:51 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-14 21:27:51 BadgerService: Keepalive scheduled in 900s
+[I] 12-14 21:27:54 LogShipper: Shipped 482 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-14 21:29:11 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
+[W] 12-14 21:29:13 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-14 21:30:00 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
+[I] 12-14 21:30:12 BadgerService: Realtime subscribed OK -- badger-svc-13b0b02c-1342-4779-b001-dd80e6fd3688 status=SUBSCRIBED
+[W] 12-14 21:34:13 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[E] 12-14 21:34:14 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname (retry #1 in 10s)
+[E] 12-14 21:34:14 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
+[W] 12-14 21:34:16 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-14 21:34:16 BadgerService: startRealtimeSync: in backoff for 8s more � skipping
+[I] 12-14 21:34:26 BadgerService: Realtime subscribed OK -- badger-svc-c8227730-4bbd-481d-ad17-2c10db87a28f status=SUBSCRIBED
+[I] 12-14 21:42:51 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-14 21:42:51 BadgerService: Keepalive scheduled in 900s
