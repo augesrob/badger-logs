@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-15 03:57:51 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-15 04:12:51 ===
 [I] 12-14 22:42:09 WatchNotif: ?? Notif ID: -658231586
 [I] 12-14 22:42:09 WatchNotif: ? Successfully sent to watch: Truck 240 - In Back ? In Front
 [I] 12-14 22:42:12 TTS: Speaking: Truck 207, In Front
@@ -459,3 +459,10 @@
 [I] 12-15 03:57:27 WatchNotif: ? Successfully sent to watch: Truck 194 - In Door ? Put Away
 [I] 12-15 03:57:51 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-15 03:57:51 BadgerService: Keepalive scheduled in 900s
+[I] 12-15 03:57:53 LogShipper: Shipped 460 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-15 04:05:05 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
+[W] 12-15 04:05:07 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-15 04:05:54 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
+[I] 12-15 04:06:06 BadgerService: Realtime subscribed OK -- badger-svc-45496949-a468-43dc-8e53-b4fe595c795d status=SUBSCRIBED
+[I] 12-15 04:12:51 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-15 04:12:51 BadgerService: Keepalive scheduled in 900s
