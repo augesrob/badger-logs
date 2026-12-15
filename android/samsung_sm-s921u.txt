@@ -1,20 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-14 21:42:51 ===
-[W] 12-09 15:46:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-09 15:46:44 BadgerService: Keepalive scheduled in 900s
-[W] 12-09 15:46:44 BadgerService: startRealtimeSync: in backoff for 145s more � skipping
-[I] 12-09 15:46:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-09 15:46:47 LogShipper: Shipped 414 log lines to badger-logs/android/samsung_sm-s921u.txt
-[E] 12-09 15:49:10 BadgerService: Unhandled coroutine: IndexOutOfBoundsException: index: 1, size: 1
-[E] 12-09 15:49:56 BadgerService: Realtime: 32 consecutive failures � cooling down 5 min
-[E] 12-09 15:49:56 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #32 in 300s)
-[E] 12-09 15:55:43 BadgerService: Realtime: 33 consecutive failures � cooling down 5 min
-[E] 12-09 15:55:43 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #33 in 300s)
-[E] 12-09 16:01:31 BadgerService: Realtime: 34 consecutive failures � cooling down 5 min
-[E] 12-09 16:01:31 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #34 in 300s)
-[I] 12-09 16:01:44 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-09 16:01:44 BadgerService: Keepalive scheduled in 900s
-[W] 12-09 16:01:44 BadgerService: startRealtimeSync: in backoff for 287s more � skipping
-[W] 12-09 16:01:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+=== samsung SM-S921U | v216 | shipped 2026-12-14 21:57:51 ===
 [I] 12-09 16:01:47 LogShipper: Shipped 426 log lines to badger-logs/android/samsung_sm-s921u.txt
 [E] 12-09 16:07:17 BadgerService: Realtime: 35 consecutive failures � cooling down 5 min
 [E] 12-09 16:07:17 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #35 in 300s)
@@ -494,3 +478,24 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-14 21:34:26 BadgerService: Realtime subscribed OK -- badger-svc-c8227730-4bbd-481d-ad17-2c10db87a28f status=SUBSCRIBED
 [I] 12-14 21:42:51 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-14 21:42:51 BadgerService: Keepalive scheduled in 900s
+[I] 12-14 21:42:53 LogShipper: Shipped 495 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 12-14 21:54:08 TTS: Speaking: Truck 188-1, 8
+[I] 12-14 21:54:08 WatchNotif: ?? PUSHING NOTIF: Truck 188-1 - In Door ? 8 (tag=watch_truck_188-1)
+[I] 12-14 21:54:08 WatchNotif: ?? Notif ID: -1201156859
+[I] 12-14 21:54:08 WatchNotif: ? Successfully sent to watch: Truck 188-1 - In Door ? 8
+[I] 12-14 21:54:13 TTS: Speaking: Truck 223-1, In Door
+[I] 12-14 21:54:13 WatchNotif: ?? PUSHING NOTIF: Truck 223-1 - In Front ? In Door (tag=watch_truck_223-1)
+[I] 12-14 21:54:13 WatchNotif: ?? Notif ID: -1200416889
+[I] 12-14 21:54:13 WatchNotif: ? Successfully sent to watch: Truck 223-1 - In Front ? In Door
+[I] 12-14 21:55:22 TTS: Speaking: Truck 222-1, On Route
+[I] 12-14 21:55:22 WatchNotif: ?? PUSHING NOTIF: Truck 222-1 - In Door ? On Route (tag=watch_truck_222-1)
+[I] 12-14 21:55:22 WatchNotif: ?? Notif ID: -1200417850
+[I] 12-14 21:55:22 WatchNotif: ? Successfully sent to watch: Truck 222-1 - In Door ? On Route
+[I] 12-14 21:55:28 TTS: Speaking: Truck 177-1, In Door
+[I] 12-14 21:55:28 WatchNotif: ?? PUSHING NOTIF: Truck 177-1 - In Front ? In Door (tag=watch_truck_177-1)
+[I] 12-14 21:55:28 WatchNotif: ?? Notif ID: -1201187611
+[I] 12-14 21:55:28 WatchNotif: ? Successfully sent to watch: Truck 177-1 - In Front ? In Door
+[W] 12-14 21:57:46 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
+[W] 12-14 21:57:48 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[I] 12-14 21:57:51 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[W] 12-14 21:57:51 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
