@@ -1,20 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-15 05:12:52 ===
-[W] 12-14 22:45:12 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
-[W] 12-14 22:45:14 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[E] 12-14 22:46:00 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
-[I] 12-14 22:46:12 BadgerService: Realtime subscribed OK -- badger-svc-285ccb3f-d3fe-4749-82e9-466ced9f3ff2 status=SUBSCRIBED
-[I] 12-14 22:50:15 AppUpdater: Checking via website (current=216)
-[I] 12-14 22:50:16 AppUpdater: Up to date via website (current=216 latest=216)
-[I] 12-14 22:50:16 AppUpdater: Checking via GitHub direct (current=216)
-[I] 12-14 22:50:17 AppUpdater: Up to date via GitHub (current=216 latest=216)
-[I] 12-14 22:50:18 AppUpdater: Checking via website (current=216)
-[I] 12-14 22:50:18 AppUpdater: Up to date via website (current=216 latest=216)
-[I] 12-14 22:50:18 AppUpdater: Checking via GitHub direct (current=216)
-[I] 12-14 22:50:18 AppUpdater: Up to date via GitHub (current=216 latest=216)
-[I] 12-14 22:50:28 Movement: Truck 224-2 status → In Front
-[I] 12-14 22:50:28 BadgerRepo: updateMovementStatus OK — truck=224-2 statusId=4
-[I] 12-14 22:50:28 TTS: Speaking: Truck 224-2, In Front
-[I] 12-14 22:50:28 WatchNotif: ?? Notif ID: -1200415927
+=== samsung SM-S921U | v216 | shipped 2026-12-15 05:27:52 ===
 [I] 12-14 22:50:28 WatchNotif: ?? PUSHING NOTIF: Truck 224-2 - Transfer ? In Front (tag=watch_truck_224-2)
 [I] 12-14 22:50:28 WatchNotif: ? Successfully sent to watch: Truck 224-2 - Transfer ? In Front
 [I] 12-14 22:51:30 Movement: Truck 246 status → In Front
@@ -499,3 +483,19 @@
 [I] 12-15 05:12:51 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-15 05:12:51 BadgerService: Keepalive scheduled in 900s
 [W] 12-15 05:12:51 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-15 05:12:53 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-15 05:13:38 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #9 in 80s)
+[W] 12-15 05:15:34 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-15 05:16:20 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #10 in 80s)
+[E] 12-15 05:18:26 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #11 in 300s)
+[E] 12-15 05:18:26 BadgerService: Realtime: 11 consecutive failures � cooling down 5 min
+[W] 12-15 05:20:16 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-15 05:20:16 BadgerService: startRealtimeSync: in backoff for 190s more � skipping
+[W] 12-15 05:22:36 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-15 05:22:36 BadgerService: startRealtimeSync: in backoff for 49s more � skipping
+[E] 12-15 05:24:13 BadgerService: Realtime: 12 consecutive failures � cooling down 5 min
+[E] 12-15 05:24:13 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #12 in 300s)
+[I] 12-15 05:27:52 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-15 05:27:52 BadgerService: Keepalive scheduled in 900s
+[W] 12-15 05:27:52 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-15 05:27:52 BadgerService: startRealtimeSync: in backoff for 81s more � skipping
