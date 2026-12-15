@@ -1,7 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-14 22:12:51 ===
-[E] 12-09 16:24:47 BadgerService: Realtime: 38 consecutive failures � cooling down 5 min
-[E] 12-09 16:24:47 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #38 in 300s)
-[W] 12-09 16:27:58 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
+=== samsung SM-S921U | v216 | shipped 2026-12-14 22:27:51 ===
 [W] 12-09 16:27:58 BadgerService: startRealtimeSync: in backoff for 108s more � skipping
 [E] 12-09 16:30:34 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #39 in 300s)
 [E] 12-09 16:30:34 BadgerService: Realtime: 39 consecutive failures � cooling down 5 min
@@ -499,3 +496,6 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-14 22:11:16 WatchNotif: ? Successfully sent to watch: Truck 165 - In Back ? In Front
 [I] 12-14 22:12:51 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-14 22:12:51 BadgerService: Keepalive scheduled in 900s
+[I] 12-14 22:12:53 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 12-14 22:27:51 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-14 22:27:51 BadgerService: Keepalive scheduled in 900s
