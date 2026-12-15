@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-15 10:42:52 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-15 10:57:52 ===
 [I] 12-15 03:05:46 Movement: Truck 243 status → Put Away
 [I] 12-15 03:05:47 BadgerRepo: updateMovementStatus OK — truck=243 statusId=2
 [I] 12-15 03:05:47 TTS: Speaking: Truck 243, Put Away
@@ -461,3 +461,12 @@
 [I] 12-15 10:42:52 BadgerService: Keepalive scheduled in 900s
 [W] 12-15 10:42:52 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-15 10:42:52 BadgerService: startRealtimeSync: in backoff for 231s more � skipping
+[I] 12-15 10:42:54 LogShipper: Shipped 462 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-15 10:47:30 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #68 in 300s)
+[E] 12-15 10:47:30 BadgerService: Realtime: 68 consecutive failures � cooling down 5 min
+[E] 12-15 10:53:17 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #69 in 300s)
+[E] 12-15 10:53:17 BadgerService: Realtime: 69 consecutive failures � cooling down 5 min
+[I] 12-15 10:57:52 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-15 10:57:52 BadgerService: Keepalive scheduled in 900s
+[W] 12-15 10:57:52 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-15 10:57:52 BadgerService: startRealtimeSync: in backoff for 24s more � skipping
