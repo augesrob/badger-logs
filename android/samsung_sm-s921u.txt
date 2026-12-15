@@ -1,18 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-15 12:12:52 ===
-[I] 12-15 03:13:18 WatchNotif: ?? PUSHING NOTIF: Truck 160 - In Door ? Put Away (tag=watch_truck_160)
-[I] 12-15 03:13:18 WatchNotif: ?? Notif ID: -658232485
-[I] 12-15 03:13:18 TTS: Speaking: Truck 160, Put Away
-[I] 12-15 03:13:18 WatchNotif: ? Successfully sent to watch: Truck 160 - In Door ? Put Away
-[I] 12-15 03:13:25 Movement: Truck 241 status → On Route
-[I] 12-15 03:13:25 BadgerRepo: updateMovementStatus OK — truck=241 statusId=3
-[I] 12-15 03:13:25 TTS: Speaking: Truck 241, On Route
-[I] 12-15 03:13:25 WatchNotif: ?? PUSHING NOTIF: Truck 241 - In Door ? On Route (tag=watch_truck_241)
-[I] 12-15 03:13:25 WatchNotif: ?? Notif ID: -658231585
-[I] 12-15 03:13:25 WatchNotif: ? Successfully sent to watch: Truck 241 - In Door ? On Route
-[I] 12-15 03:13:27 Movement: Truck 241 status → Put Away
-[I] 12-15 03:13:28 BadgerRepo: updateMovementStatus OK — truck=241 statusId=2
-[I] 12-15 03:13:28 TTS: Speaking: Truck 241, Put Away
-[I] 12-15 03:13:28 WatchNotif: ?? PUSHING NOTIF: Truck 241 - On Route ? Put Away (tag=watch_truck_241)
+=== samsung SM-S921U | v216 | shipped 2026-12-15 12:27:52 ===
 [I] 12-15 03:13:28 WatchNotif: ?? Notif ID: -658231585
 [I] 12-15 03:13:28 WatchNotif: ? Successfully sent to watch: Truck 241 - On Route ? Put Away
 [I] 12-15 03:14:13 AppUpdater: Checking via website (current=216)
@@ -499,3 +485,17 @@
 [I] 12-15 12:12:52 BadgerService: Keepalive scheduled in 900s
 [W] 12-15 12:12:52 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-15 12:12:52 BadgerService: startRealtimeSync: in backoff for 71s more � skipping
+[I] 12-15 12:12:55 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-15 12:14:51 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #83 in 300s)
+[E] 12-15 12:14:51 BadgerService: Realtime: 83 consecutive failures � cooling down 5 min
+[I] 12-15 12:19:16 AppUpdater: Checking via website (current=216)
+[I] 12-15 12:19:18 AppUpdater: Up to date via website (current=216 latest=216)
+[I] 12-15 12:19:18 AppUpdater: Checking via GitHub direct (current=216)
+[W] 12-15 12:19:18 AppUpdater: GitHub direct check failed: Job was cancelled
+[I] 12-15 12:19:18 AppUpdater: Checking via website (current=216)
+[I] 12-15 12:19:18 AppUpdater: Up to date via website (current=216 latest=216)
+[I] 12-15 12:19:18 AppUpdater: Checking via GitHub direct (current=216)
+[I] 12-15 12:19:19 AppUpdater: Up to date via GitHub (current=216 latest=216)
+[I] 12-15 12:19:52 BadgerService: Realtime subscribed OK -- badger-svc-5c7df6a8-06ee-45d7-bf5d-fdf8ecb18f9a status=SUBSCRIBED
+[I] 12-15 12:27:52 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-15 12:27:52 BadgerService: Keepalive scheduled in 900s
