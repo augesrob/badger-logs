@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-10 18:01:46 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-14 20:57:51 ===
 [W] 12-09 15:46:44 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-09 15:46:44 BadgerService: Keepalive scheduled in 900s
 [W] 12-09 15:46:44 BadgerService: startRealtimeSync: in backoff for 145s more � skipping
@@ -444,3 +444,34 @@
 [I] 12-10 18:01:46 BadgerService: Keepalive scheduled in 900s
 [W] 12-10 18:01:46 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-10 18:01:46 BadgerService: startRealtimeSync: in backoff for 289s more � skipping
+[I] 12-10 18:01:48 LogShipper: Shipped 445 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-10 18:02:39 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-10 18:02:39 BadgerService: startRealtimeSync: in backoff for 236s more � skipping
+[I] 12-14 20:42:51 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-14 20:42:51 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
+[W] 12-14 20:42:51 BadgerService: FGS microphone blocked � starting without mic FGS type
+[W] 12-14 20:42:51 AuthManager: JWT refresh failed: No refresh token found in current session
+[I] 12-14 20:42:51 AuthManager: Session expired — trying HWID silent login
+[I] 12-14 20:42:51 AuthManager: HWID silent login for felipe@badgerliquor.com
+[I] 12-14 20:42:51 BadgerService: Keepalive scheduled in 900s
+[I] 12-14 20:42:51 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-14 20:42:51 FCM: ?? FCM Token: dvTBy6v-SeeqNwaR4dsK...
+[E] 12-14 20:42:51 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 12-14 20:42:52 TTS: Engine initialized OK
+[I] 12-14 20:42:52 TTS: Speaking: Badger live monitoring active
+[I] 12-14 20:42:52 AuthManager: Sign in OK — felipe role=admin
+[I] 12-14 20:42:52 AuthManager: HWID silent login OK
+[I] 12-14 20:42:52 AuthManager: Profile realtime watch started for ab7ead08-515b-49cd-9dc1-3b45005ae801
+[I] 12-14 20:42:53 BadgerService: Realtime subscribed OK -- badger-svc-c02f4d0c-532f-48eb-bdc6-16b9dda46e69 status=SUBSCRIBED
+[I] 12-14 20:49:35 TTS: Speaking: Truck 232, Put Away
+[I] 12-14 20:49:35 WatchNotif: ?? PUSHING NOTIF: Truck 232 - In Door ? Put Away (tag=watch_truck_232)
+[I] 12-14 20:49:35 WatchNotif: ?? Notif ID: -658231615
+[I] 12-14 20:49:35 WatchNotif: ? Successfully sent to watch: Truck 232 - In Door ? Put Away
+[I] 12-14 20:49:42 TTS: Speaking: Truck 187-1, In Door
+[I] 12-14 20:49:42 WatchNotif: ?? PUSHING NOTIF: Truck 187-1 - In Front ? In Door (tag=watch_truck_187-1)
+[I] 12-14 20:49:42 WatchNotif: ?? Notif ID: -1201157820
+[I] 12-14 20:49:42 WatchNotif: ? Successfully sent to watch: Truck 187-1 - In Front ? In Door
+[I] 12-14 20:57:51 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-14 20:57:51 BadgerService: Keepalive scheduled in 900s
