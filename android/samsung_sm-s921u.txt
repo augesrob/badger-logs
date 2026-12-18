@@ -1,14 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-17 22:12:55 ===
-[I] 12-16 20:42:54 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-16 20:42:54 BadgerService: Keepalive scheduled in 900s
-[W] 12-16 20:42:54 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-16 20:42:56 LogShipper: Shipped 343 log lines to badger-logs/android/samsung_sm-s921u.txt
-[W] 12-16 20:51:46 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[W] 12-16 20:57:08 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[I] 12-16 20:57:54 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-16 20:57:54 BadgerService: Keepalive scheduled in 900s
-[W] 12-16 20:57:54 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-16 20:57:56 LogShipper: Shipped 349 log lines to badger-logs/android/samsung_sm-s921u.txt
+=== samsung SM-S921U | v216 | shipped 2026-12-17 22:27:55 ===
 [W] 12-16 20:58:30 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
 [W] 12-16 21:01:16 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
 [W] 12-16 21:01:50 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
@@ -499,3 +489,13 @@
 [I] 12-17 22:12:55 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-17 22:12:55 BadgerService: Keepalive scheduled in 900s
 [W] 12-17 22:12:55 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-17 22:12:57 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-17 22:14:46 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-17 22:25:28 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-17 22:25:29 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
+[E] 12-17 22:25:29 BadgerService: Realtime: 58 consecutive failures � cooling down 5 min
+[E] 12-17 22:25:29 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname (retry #58 in 300s)
+[I] 12-17 22:27:55 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-17 22:27:55 BadgerService: Keepalive scheduled in 900s
+[W] 12-17 22:27:55 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-17 22:27:55 BadgerService: startRealtimeSync: in backoff for 153s more � skipping
