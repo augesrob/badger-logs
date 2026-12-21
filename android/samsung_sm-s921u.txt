@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-20 22:22:33 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-20 22:37:33 ===
 [I] 12-17 10:12:57 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
 [I] 12-17 10:27:55 BadgerService: Keepalive scheduled in 900s
 [W] 12-17 10:27:55 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
@@ -366,3 +366,22 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-20 22:19:17 WatchNotif: ? Successfully sent to watch: Truck 241 - In Back ? In Front
 [I] 12-20 22:22:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-20 22:22:33 BadgerService: Keepalive scheduled in 900s
+[I] 12-20 22:22:36 LogShipper: Shipped 367 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-20 22:29:18 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
+[W] 12-20 22:29:20 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-20 22:30:07 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
+[I] 12-20 22:30:18 BadgerService: Realtime subscribed OK -- badger-svc-7618175b-826c-4b6e-b301-dbf18adcf7d7 status=SUBSCRIBED
+[I] 12-20 22:32:39 TTS: Speaking: Truck 160, In Front
+[I] 12-20 22:32:39 WatchNotif: ?? PUSHING NOTIF: Truck 160 - Ready ? In Front (tag=watch_truck_160)
+[I] 12-20 22:32:39 WatchNotif: ?? Notif ID: -658232485
+[I] 12-20 22:32:39 WatchNotif: ? Successfully sent to watch: Truck 160 - Ready ? In Front
+[I] 12-20 22:33:18 TTS: Speaking: Truck 222-1, On Route
+[I] 12-20 22:33:18 WatchNotif: ?? PUSHING NOTIF: Truck 222-1 - In Door ? On Route (tag=watch_truck_222-1)
+[I] 12-20 22:33:18 WatchNotif: ?? Notif ID: -1200417850
+[I] 12-20 22:33:18 WatchNotif: ? Successfully sent to watch: Truck 222-1 - In Door ? On Route
+[I] 12-20 22:33:30 TTS: Speaking: Truck 248-2, In Door
+[I] 12-20 22:33:30 WatchNotif: ?? PUSHING NOTIF: Truck 248-2 - In Front ? In Door (tag=watch_truck_248-2)
+[I] 12-20 22:33:30 WatchNotif: ?? Notif ID: -1200352501
+[I] 12-20 22:33:30 WatchNotif: ? Successfully sent to watch: Truck 248-2 - In Front ? In Door
+[I] 12-20 22:37:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-20 22:37:33 BadgerService: Keepalive scheduled in 900s
