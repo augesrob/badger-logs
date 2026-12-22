@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-21 18:59:01 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-21 19:14:01 ===
 [I] 12-21 03:41:22 WatchNotif: ?? PUSHING NOTIF: Truck 188-1 - In Door ? On Route (tag=watch_truck_188-1)
 [I] 12-21 03:41:22 WatchNotif: ?? Notif ID: -1201156859
 [I] 12-21 03:41:22 WatchNotif: ? Successfully sent to watch: Truck 188-1 - In Door ? On Route
@@ -381,3 +381,17 @@
 [E] 12-21 18:57:35 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #7 in 80s)
 [I] 12-21 18:59:01 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [W] 12-21 18:59:01 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-21 18:59:01 BadgerService: Keepalive scheduled in 900s
+[E] 12-21 18:59:01 BadgerService: Unhandled coroutine: IndexOutOfBoundsException: index: 4, size: 4
+[I] 12-21 18:59:03 LogShipper: Shipped 382 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-21 18:59:48 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #8 in 80s)
+[E] 12-21 19:01:54 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #9 in 80s)
+[E] 12-21 19:04:00 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #10 in 80s)
+[E] 12-21 19:06:07 BadgerService: Realtime: 11 consecutive failures � cooling down 5 min
+[E] 12-21 19:06:07 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #11 in 300s)
+[E] 12-21 19:11:53 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #12 in 300s)
+[E] 12-21 19:11:53 BadgerService: Realtime: 12 consecutive failures � cooling down 5 min
+[I] 12-21 19:14:01 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-21 19:14:01 BadgerService: Keepalive scheduled in 900s
+[W] 12-21 19:14:01 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-21 19:14:01 BadgerService: startRealtimeSync: in backoff for 171s more � skipping
