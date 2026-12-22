@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-22 06:59:02 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-22 07:14:02 ===
 [E] 12-21 19:58:40 BadgerService: Realtime: 20 consecutive failures � cooling down 5 min
 [I] 12-21 19:59:01 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-21 19:59:01 BadgerService: Keepalive scheduled in 900s
@@ -453,3 +453,14 @@
 [I] 12-22 06:59:02 BadgerService: Keepalive scheduled in 900s
 [W] 12-22 06:59:02 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-22 06:59:02 BadgerService: startRealtimeSync: in backoff for 215s more � skipping
+[I] 12-22 06:59:04 LogShipper: Shipped 454 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-22 07:03:24 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #135 in 300s)
+[E] 12-22 07:03:24 BadgerService: Realtime: 135 consecutive failures � cooling down 5 min
+[W] 12-22 07:05:40 BadgerService: startRealtimeSync: in backoff for 164s more � skipping
+[W] 12-22 07:05:40 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-22 07:09:11 BadgerService: Realtime: 136 consecutive failures � cooling down 5 min
+[E] 12-22 07:09:11 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #136 in 300s)
+[I] 12-22 07:14:02 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-22 07:14:02 BadgerService: Keepalive scheduled in 900s
+[W] 12-22 07:14:02 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-22 07:14:02 BadgerService: startRealtimeSync: in backoff for 8s more � skipping
