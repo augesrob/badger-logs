@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-21 19:29:01 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-21 19:44:01 ===
 [I] 12-21 03:41:22 WatchNotif: ?? PUSHING NOTIF: Truck 188-1 - In Door ? On Route (tag=watch_truck_188-1)
 [I] 12-21 03:41:22 WatchNotif: ?? Notif ID: -1201156859
 [I] 12-21 03:41:22 WatchNotif: ? Successfully sent to watch: Truck 188-1 - In Door ? On Route
@@ -403,3 +403,15 @@
 [I] 12-21 19:29:01 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [W] 12-21 19:29:01 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-21 19:29:01 BadgerService: Keepalive scheduled in 900s
+[I] 12-21 19:29:04 LogShipper: Shipped 404 log lines to badger-logs/android/samsung_sm-s921u.txt
+[E] 12-21 19:29:48 BadgerService: Realtime: 15 consecutive failures � cooling down 5 min
+[E] 12-21 19:29:48 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #15 in 300s)
+[E] 12-21 19:35:34 BadgerService: Realtime: 16 consecutive failures � cooling down 5 min
+[E] 12-21 19:35:34 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #16 in 300s)
+[E] 12-21 19:40:34 BadgerService: Unhandled coroutine: IndexOutOfBoundsException: index: 1, size: 1
+[E] 12-21 19:41:20 BadgerService: Realtime: 17 consecutive failures � cooling down 5 min
+[E] 12-21 19:41:20 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #17 in 300s)
+[I] 12-21 19:44:01 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-21 19:44:01 BadgerService: Keepalive scheduled in 900s
+[W] 12-21 19:44:01 BadgerService: startRealtimeSync: in backoff for 138s more � skipping
+[W] 12-21 19:44:01 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
