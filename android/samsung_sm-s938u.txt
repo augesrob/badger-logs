@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-23 05:00:05 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-23 05:15:05 ===
 [I] 11-20 06:29:01 LogShipper: Shipped 426 log lines to badger-logs/android/samsung_sm-s938u.txt
 [E] 11-20 06:33:14 BadgerService: Realtime: 38 consecutive failures � cooling down 5 min
 [E] 11-20 06:33:14 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #38 in 300s)
@@ -379,3 +379,10 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-23 04:45:07 LogShipper: Shipped 377 log lines to badger-logs/android/samsung_sm-s938u.txt
 [I] 12-23 05:00:05 BadgerService: Keepalive scheduled in 900s
 [I] 12-23 05:00:05 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-23 05:00:08 LogShipper: Shipped 380 log lines to badger-logs/android/samsung_sm-s938u.txt
+[W] 12-23 05:14:13 BadgerService: Heartbeat: channel UNSUBSCRIBING -- restarting
+[E] 12-23 05:15:00 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #1 in 10s)
+[I] 12-23 05:15:05 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-23 05:15:05 BadgerService: Keepalive scheduled in 900s
+[W] 12-23 05:15:05 BadgerService: startRealtimeSync: in backoff for 4s more � skipping
+[W] 12-23 05:15:05 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
