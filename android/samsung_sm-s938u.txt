@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-23 06:45:05 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-23 07:00:05 ===
 [I] 11-20 06:29:01 LogShipper: Shipped 426 log lines to badger-logs/android/samsung_sm-s938u.txt
 [E] 11-20 06:33:14 BadgerService: Realtime: 38 consecutive failures � cooling down 5 min
 [E] 11-20 06:33:14 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #38 in 300s)
@@ -455,3 +455,16 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-23 06:45:05 BadgerService: Keepalive scheduled in 900s
 [W] 12-23 06:45:05 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-23 06:45:05 BadgerService: startRealtimeSync: in backoff for 139s more � skipping
+[I] 12-23 06:45:08 LogShipper: Shipped 456 log lines to badger-logs/android/samsung_sm-s938u.txt
+[E] 12-23 06:48:13 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #24 in 300s)
+[E] 12-23 06:48:13 BadgerService: Realtime: 24 consecutive failures � cooling down 5 min
+[W] 12-23 06:51:45 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-23 06:51:45 BadgerService: startRealtimeSync: in backoff for 87s more � skipping
+[E] 12-23 06:53:59 BadgerService: Realtime: 25 consecutive failures � cooling down 5 min
+[E] 12-23 06:53:59 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #25 in 300s)
+[E] 12-23 06:59:45 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #26 in 300s)
+[E] 12-23 06:59:45 BadgerService: Realtime: 26 consecutive failures � cooling down 5 min
+[I] 12-23 07:00:05 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-23 07:00:05 BadgerService: Keepalive scheduled in 900s
+[W] 12-23 07:00:05 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-23 07:00:05 BadgerService: startRealtimeSync: in backoff for 279s more � skipping
