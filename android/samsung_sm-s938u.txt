@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-10 14:53:37 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-23 04:15:05 ===
 [I] 11-20 06:29:01 LogShipper: Shipped 426 log lines to badger-logs/android/samsung_sm-s938u.txt
 [E] 11-20 06:33:14 BadgerService: Realtime: 38 consecutive failures � cooling down 5 min
 [E] 11-20 06:33:14 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #38 in 300s)
@@ -264,3 +264,109 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-10 14:53:37 BadgerService: Keepalive scheduled in 900s
 [W] 12-10 14:53:37 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-10 14:53:37 FCM: ?? FCM Token: el5vhD6iTICzS-Ij5-JN...
+[E] 12-10 14:53:37 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 12-10 14:53:37 AuthManager: HWID silent login for rfa1991@gmail.com
+[I] 12-10 14:53:37 TTS: Engine initialized OK
+[I] 12-10 14:53:37 TTS: Speaking: Badger live monitoring active
+[I] 12-10 14:53:39 AuthManager: Sign in OK — augesrob role=admin
+[I] 12-10 14:53:39 AuthManager: HWID silent login OK
+[I] 12-10 14:53:39 AuthManager: Profile realtime watch started for 1520c91a-f7ef-4a96-946b-31c18015a0c3
+[W] 12-10 14:53:39 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-10 14:53:39 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[I] 12-10 14:53:39 LogShipper: Shipped 265 log lines to badger-logs/android/samsung_sm-s938u.txt
+[I] 12-10 14:53:52 AppUpdater: Checking via website (current=216)
+[I] 12-10 14:53:54 AppUpdater: Checking via GitHub direct (current=216)
+[I] 12-10 14:53:54 AppUpdater: Up to date via website (current=216 latest=216)
+[I] 12-10 14:53:54 AppUpdater: Checking via website (current=0)
+[I] 12-10 14:53:54 AppUpdater: Update found via website: access-v216
+[I] 12-10 14:53:55 AppUpdater: Up to date via GitHub (current=216 latest=216)
+[I] 12-10 14:53:56 BadgerService: User explicitly stopped service -- keepalive cancelled
+[I] 12-10 18:10:09 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-10 18:10:09 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
+[W] 12-10 18:10:09 BadgerService: FGS microphone blocked � starting without mic FGS type
+[W] 12-10 18:10:09 AuthManager: JWT refresh failed: No refresh token found in current session
+[I] 12-10 18:10:09 AuthManager: Session expired — trying HWID silent login
+[I] 12-10 18:10:09 AuthManager: HWID silent login for rfa1991@gmail.com
+[I] 12-10 18:10:09 BadgerService: Keepalive scheduled in 900s
+[I] 12-10 18:10:09 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-10 18:10:09 FCM: ?? FCM Token: el5vhD6iTICzS-Ij5-JN...
+[E] 12-10 18:10:09 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 12-10 18:10:09 TTS: Engine initialized OK
+[I] 12-10 18:10:09 TTS: Speaking: Badger live monitoring active
+[I] 12-10 18:10:10 AuthManager: HWID silent login OK
+[I] 12-10 18:10:10 AuthManager: Sign in OK — augesrob role=admin
+[I] 12-10 18:10:10 AuthManager: Profile realtime watch started for 1520c91a-f7ef-4a96-946b-31c18015a0c3
+[I] 12-10 18:10:11 BadgerService: Realtime subscribed OK -- badger-svc-ebdf07b7-1497-4755-a66c-ff28d5808551 status=SUBSCRIBED
+[I] 12-10 18:10:59 AppUpdater: Checking via website (current=216)
+[I] 12-10 18:11:01 AppUpdater: Checking via GitHub direct (current=216)
+[I] 12-10 18:11:01 AppUpdater: Up to date via website (current=216 latest=216)
+[I] 12-10 18:11:02 AppUpdater: Up to date via GitHub (current=216 latest=216)
+[I] 12-10 18:11:03 AppUpdater: Checking via website (current=0)
+[I] 12-10 18:11:03 AppUpdater: Update found via website: access-v216
+[I] 12-10 18:11:05 BadgerService: User explicitly stopped service -- keepalive cancelled
+[I] 12-23 04:14:06 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-23 04:14:06 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
+[W] 12-23 04:14:06 AuthManager: JWT refresh failed: No refresh token found in current session
+[I] 12-23 04:14:06 AuthManager: Session expired — trying HWID silent login
+[I] 12-23 04:14:06 MainActivity: BadgerService started (mic=true)
+[I] 12-23 04:14:06 AppUpdater: Checking via website (current=216)
+[I] 12-23 04:14:06 AuthManager: HWID silent login for rfa1991@gmail.com
+[I] 12-23 04:14:06 BadgerService: Keepalive scheduled in 900s
+[I] 12-23 04:14:06 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-23 04:14:06 TTS: Engine initialized OK
+[I] 12-23 04:14:06 TTS: Speaking: Badger live monitoring active
+[I] 12-23 04:14:06 FCM: ?? FCM Token: el5vhD6iTICzS-Ij5-JN...
+[E] 12-23 04:14:06 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 12-23 04:14:07 AuthManager: Sign in OK — augesrob role=admin
+[I] 12-23 04:14:07 AuthManager: HWID silent login OK
+[I] 12-23 04:14:07 AuthManager: Profile realtime watch started for 1520c91a-f7ef-4a96-946b-31c18015a0c3
+[I] 12-23 04:14:07 AppUpdater: Up to date via website (current=216 latest=216)
+[I] 12-23 04:14:07 AppUpdater: Checking via GitHub direct (current=216)
+[I] 12-23 04:14:08 BadgerService: Realtime subscribed OK -- badger-svc-b79af8ae-aa68-4a23-a542-3015b5fd74a4 status=SUBSCRIBED
+[I] 12-23 04:14:08 AppUpdater: Up to date via GitHub (current=216 latest=216)
+[I] 12-23 04:14:19 Movement: Truck 152 status → In Door
+[I] 12-23 04:14:19 BadgerRepo: updateMovementStatus OK — truck=152 statusId=1
+[I] 12-23 04:14:20 TTS: Speaking: Truck 152, In Door
+[I] 12-23 04:14:21 WatchNotif: ?? PUSHING NOTIF: Truck 152 - In Front ? In Door (tag=watch_truck_152)
+[I] 12-23 04:14:21 WatchNotif: ?? Notif ID: -658232514
+[I] 12-23 04:14:21 WatchNotif: ? Successfully sent to watch: Truck 152 - In Front ? In Door
+[I] 12-23 04:14:22 Movement: Truck 189-1 status → On Route
+[I] 12-23 04:14:22 BadgerRepo: updateMovementStatus OK — truck=189-1 statusId=3
+[I] 12-23 04:14:23 TTS: Speaking: Truck 189-1, On Route
+[I] 12-23 04:14:23 WatchNotif: ?? PUSHING NOTIF: Truck 189-1 - In Door ? On Route (tag=watch_truck_189-1)
+[I] 12-23 04:14:23 WatchNotif: ?? Notif ID: -1201155898
+[I] 12-23 04:14:23 WatchNotif: ? Successfully sent to watch: Truck 189-1 - In Door ? On Route
+[I] 12-23 04:14:26 Movement: Truck 245 status → In Door
+[I] 12-23 04:14:26 BadgerRepo: updateMovementStatus OK — truck=245 statusId=1
+[I] 12-23 04:14:26 TTS: Speaking: Truck 245, In Door
+[I] 12-23 04:14:26 WatchNotif: ?? PUSHING NOTIF: Truck 245 - In Front ? In Door (tag=watch_truck_245)
+[I] 12-23 04:14:26 WatchNotif: ?? Notif ID: -658231581
+[I] 12-23 04:14:26 WatchNotif: ? Successfully sent to watch: Truck 245 - In Front ? In Door
+[I] 12-23 04:14:28 Movement: Truck 261 status → In Door
+[I] 12-23 04:14:28 BadgerRepo: updateMovementStatus OK — truck=261 statusId=1
+[I] 12-23 04:14:29 TTS: Speaking: Truck 261, In Door
+[I] 12-23 04:14:29 WatchNotif: ?? PUSHING NOTIF: Truck 261 - In Front ? In Door (tag=watch_truck_261)
+[I] 12-23 04:14:29 WatchNotif: ?? Notif ID: -658231523
+[I] 12-23 04:14:29 WatchNotif: ? Successfully sent to watch: Truck 261 - In Front ? In Door
+[I] 12-23 04:14:31 Movement: Truck 213 status → In Door
+[I] 12-23 04:14:31 BadgerRepo: updateMovementStatus OK — truck=213 statusId=1
+[I] 12-23 04:14:31 TTS: Speaking: Truck 213, In Door
+[I] 12-23 04:14:32 WatchNotif: ?? PUSHING NOTIF: Truck 213 - In Front ? In Door (tag=watch_truck_213)
+[I] 12-23 04:14:32 WatchNotif: ?? Notif ID: -658231676
+[I] 12-23 04:14:32 WatchNotif: ? Successfully sent to watch: Truck 213 - In Front ? In Door
+[I] 12-23 04:14:34 Movement: Truck 230 status → In Door
+[I] 12-23 04:14:34 BadgerRepo: updateMovementStatus OK — truck=230 statusId=1
+[I] 12-23 04:14:34 TTS: Speaking: Truck 230, In Door
+[I] 12-23 04:14:34 WatchNotif: ?? Notif ID: -658231617
+[I] 12-23 04:14:34 WatchNotif: ?? PUSHING NOTIF: Truck 230 - In Front ? In Door (tag=watch_truck_230)
+[I] 12-23 04:14:34 WatchNotif: ? Successfully sent to watch: Truck 230 - In Front ? In Door
+[I] 12-23 04:15:00 BadgerService: Keepalive scheduled in 2s
+[W] 12-23 04:15:00 BadgerService: onTaskRemoved -- rescheduling keepalive immediately
+[I] 12-23 04:15:05 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-23 04:15:05 BadgerService: Keepalive scheduled in 900s
