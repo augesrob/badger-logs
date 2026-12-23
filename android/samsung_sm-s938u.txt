@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-23 05:15:05 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-23 05:30:05 ===
 [I] 11-20 06:29:01 LogShipper: Shipped 426 log lines to badger-logs/android/samsung_sm-s938u.txt
 [E] 11-20 06:33:14 BadgerService: Realtime: 38 consecutive failures � cooling down 5 min
 [E] 11-20 06:33:14 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #38 in 300s)
@@ -386,3 +386,18 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-23 05:15:05 BadgerService: Keepalive scheduled in 900s
 [W] 12-23 05:15:05 BadgerService: startRealtimeSync: in backoff for 4s more � skipping
 [W] 12-23 05:15:05 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-23 05:15:07 LogShipper: Shipped 387 log lines to badger-logs/android/samsung_sm-s938u.txt
+[E] 12-23 05:15:56 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #2 in 20s)
+[E] 12-23 05:17:02 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #3 in 40s)
+[W] 12-23 05:17:04 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-23 05:17:04 BadgerService: startRealtimeSync: in backoff for 37s more � skipping
+[E] 12-23 05:18:28 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #4 in 80s)
+[E] 12-23 05:20:34 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #5 in 80s)
+[E] 12-23 05:22:40 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #6 in 80s)
+[E] 12-23 05:24:47 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #7 in 80s)
+[E] 12-23 05:26:53 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #8 in 80s)
+[E] 12-23 05:28:59 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #9 in 80s)
+[I] 12-23 05:30:05 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-23 05:30:05 BadgerService: Keepalive scheduled in 900s
+[W] 12-23 05:30:05 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-23 05:30:05 BadgerService: startRealtimeSync: in backoff for 13s more � skipping
