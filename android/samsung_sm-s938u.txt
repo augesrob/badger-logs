@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-23 12:45:06 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-23 13:00:06 ===
 [I] 12-10 18:10:09 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
 [W] 12-10 18:10:09 BadgerService: FGS microphone blocked � starting without mic FGS type
 [W] 12-10 18:10:09 AuthManager: JWT refresh failed: No refresh token found in current session
@@ -419,3 +419,14 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-23 12:45:06 BadgerService: Keepalive scheduled in 900s
 [W] 12-23 12:45:06 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-23 12:45:06 BadgerService: startRealtimeSync: in backoff for 12s more � skipping
+[I] 12-23 12:45:08 LogShipper: Shipped 420 log lines to badger-logs/android/samsung_sm-s938u.txt
+[E] 12-23 12:46:05 BadgerService: Realtime: 86 consecutive failures � cooling down 5 min
+[E] 12-23 12:46:05 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #86 in 300s)
+[E] 12-23 12:51:51 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #87 in 300s)
+[E] 12-23 12:51:51 BadgerService: Realtime: 87 consecutive failures � cooling down 5 min
+[E] 12-23 12:57:37 BadgerService: Realtime: 88 consecutive failures � cooling down 5 min
+[E] 12-23 12:57:37 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #88 in 300s)
+[I] 12-23 13:00:06 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-23 13:00:06 BadgerService: Keepalive scheduled in 900s
+[W] 12-23 13:00:06 BadgerService: startRealtimeSync: in backoff for 151s more � skipping
+[W] 12-23 13:00:06 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
