@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-23 05:30:05 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-23 05:45:05 ===
 [I] 11-20 06:29:01 LogShipper: Shipped 426 log lines to badger-logs/android/samsung_sm-s938u.txt
 [E] 11-20 06:33:14 BadgerService: Realtime: 38 consecutive failures � cooling down 5 min
 [E] 11-20 06:33:14 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #38 in 300s)
@@ -401,3 +401,17 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-23 05:30:05 BadgerService: Keepalive scheduled in 900s
 [W] 12-23 05:30:05 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-23 05:30:05 BadgerService: startRealtimeSync: in backoff for 13s more � skipping
+[I] 12-23 05:30:09 LogShipper: Shipped 402 log lines to badger-logs/android/samsung_sm-s938u.txt
+[E] 12-23 05:31:05 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #10 in 80s)
+[E] 12-23 05:33:11 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #11 in 300s)
+[E] 12-23 05:33:11 BadgerService: Realtime: 11 consecutive failures � cooling down 5 min
+[E] 12-23 05:38:57 BadgerService: Realtime: 12 consecutive failures � cooling down 5 min
+[E] 12-23 05:38:57 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #12 in 300s)
+[W] 12-23 05:41:52 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-23 05:41:52 BadgerService: startRealtimeSync: in backoff for 125s more � skipping
+[E] 12-23 05:44:43 BadgerService: Realtime: 13 consecutive failures � cooling down 5 min
+[E] 12-23 05:44:43 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #13 in 300s)
+[I] 12-23 05:45:05 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-23 05:45:05 BadgerService: Keepalive scheduled in 900s
+[W] 12-23 05:45:05 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-23 05:45:05 BadgerService: startRealtimeSync: in backoff for 278s more � skipping
