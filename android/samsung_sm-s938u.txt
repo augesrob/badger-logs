@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-24 13:30:07 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-24 13:45:07 ===
 [W] 12-24 03:45:06 BadgerService: startRealtimeSync: in backoff for 147s more � skipping
 [I] 12-24 03:45:06 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-24 03:45:08 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s938u.txt
@@ -411,3 +411,17 @@
 [I] 12-24 13:30:07 BadgerService: Keepalive scheduled in 900s
 [W] 12-24 13:30:07 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-24 13:30:07 BadgerService: startRealtimeSync: in backoff for 69s more � skipping
+[I] 12-24 13:30:09 LogShipper: Shipped 412 log lines to badger-logs/android/samsung_sm-s938u.txt
+[E] 12-24 13:32:03 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #343 in 300s)
+[E] 12-24 13:32:03 BadgerService: Realtime: 343 consecutive failures � cooling down 5 min
+[W] 12-24 13:33:12 BadgerService: startRealtimeSync: in backoff for 230s more � skipping
+[W] 12-24 13:33:12 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-24 13:37:03 BadgerService: Unhandled coroutine: IndexOutOfBoundsException: index: 5, size: 5
+[E] 12-24 13:37:49 BadgerService: Realtime: 344 consecutive failures � cooling down 5 min
+[E] 12-24 13:37:49 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #344 in 300s)
+[E] 12-24 13:43:35 BadgerService: Realtime: 345 consecutive failures � cooling down 5 min
+[E] 12-24 13:43:35 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #345 in 300s)
+[I] 12-24 13:45:07 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-24 13:45:07 BadgerService: Keepalive scheduled in 900s
+[W] 12-24 13:45:07 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-24 13:45:07 BadgerService: startRealtimeSync: in backoff for 208s more � skipping
