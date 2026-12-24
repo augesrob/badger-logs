@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-24 05:30:06 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-24 05:45:06 ===
 [E] 12-23 21:38:58 BadgerService: Realtime: 178 consecutive failures � cooling down 5 min
 [E] 12-23 21:44:44 BadgerService: Realtime: 179 consecutive failures � cooling down 5 min
 [E] 12-23 21:44:44 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #179 in 300s)
@@ -334,3 +334,15 @@
 [I] 12-24 05:30:06 BadgerService: Keepalive scheduled in 900s
 [W] 12-24 05:30:06 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [W] 12-24 05:30:06 BadgerService: startRealtimeSync: in backoff for 79s more � skipping
+[I] 12-24 05:30:08 LogShipper: Shipped 335 log lines to badger-logs/android/samsung_sm-s938u.txt
+[E] 12-24 05:31:25 BadgerService: Unhandled coroutine: IndexOutOfBoundsException: index: 1, size: 1
+[E] 12-24 05:32:12 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #260 in 300s)
+[E] 12-24 05:32:12 BadgerService: Realtime: 260 consecutive failures � cooling down 5 min
+[E] 12-24 05:37:58 BadgerService: Realtime: 261 consecutive failures � cooling down 5 min
+[E] 12-24 05:37:58 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #261 in 300s)
+[E] 12-24 05:43:44 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #262 in 300s)
+[E] 12-24 05:43:44 BadgerService: Realtime: 262 consecutive failures � cooling down 5 min
+[I] 12-24 05:45:06 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[W] 12-24 05:45:06 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-24 05:45:06 BadgerService: startRealtimeSync: in backoff for 217s more � skipping
+[I] 12-24 05:45:06 BadgerService: Keepalive scheduled in 900s
