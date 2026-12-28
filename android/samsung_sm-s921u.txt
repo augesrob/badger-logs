@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-28 00:00:33 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-28 00:15:33 ===
 [I] 12-23 01:59:03 BadgerService: Keepalive scheduled in 900s
 [W] 12-23 01:59:03 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-23 01:59:05 LogShipper: Shipped 302 log lines to badger-logs/android/samsung_sm-s921u.txt
@@ -333,3 +333,26 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-27 23:54:18 WatchNotif: ? Successfully sent to watch: Truck 160 - In Back ? In Front
 [I] 12-28 00:00:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-28 00:00:33 BadgerService: Keepalive scheduled in 900s
+[I] 12-28 00:00:35 LogShipper: Shipped 334 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 12-28 00:02:02 TTS: Speaking: Truck 177-1, 9
+[I] 12-28 00:02:02 WatchNotif: ?? PUSHING NOTIF: Truck 177-1 - In Door ? 9 (tag=watch_truck_177-1)
+[I] 12-28 00:02:02 WatchNotif: ?? Notif ID: -1201187611
+[I] 12-28 00:02:02 WatchNotif: ? Successfully sent to watch: Truck 177-1 - In Door ? 9
+[I] 12-28 00:08:49 TTS: Speaking: Truck 257, In Front
+[I] 12-28 00:08:49 WatchNotif: ?? PUSHING NOTIF: Truck 257 - In Back ? In Front (tag=watch_truck_257)
+[I] 12-28 00:08:49 WatchNotif: ?? Notif ID: -658231548
+[I] 12-28 00:08:49 WatchNotif: ? Successfully sent to watch: Truck 257 - In Back ? In Front
+[W] 12-28 00:10:16 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[E] 12-28 00:10:27 BadgerService: Realtime setup error: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms] (retry #1 in 10s)
+[E] 12-28 00:10:27 BadgerRepo: getLiveMovement FAILED: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms]
+[I] 12-28 00:10:38 BadgerService: Realtime subscribed OK -- badger-svc-316ac14c-e52a-4e6b-b8be-f63f4b94ec9f status=SUBSCRIBED
+[I] 12-28 00:11:01 TTS: Speaking: Truck 244, In Front
+[I] 12-28 00:11:01 WatchNotif: ?? PUSHING NOTIF: Truck 244 - In Back ? In Front (tag=watch_truck_244)
+[I] 12-28 00:11:01 WatchNotif: ?? Notif ID: -658231582
+[I] 12-28 00:11:01 WatchNotif: ? Successfully sent to watch: Truck 244 - In Back ? In Front
+[I] 12-28 00:13:57 TTS: Speaking: Truck 263, In Front
+[I] 12-28 00:13:57 WatchNotif: ?? PUSHING NOTIF: Truck 263 - Ready ? In Front (tag=watch_truck_263)
+[I] 12-28 00:13:57 WatchNotif: ?? Notif ID: -658231521
+[I] 12-28 00:13:57 WatchNotif: ? Successfully sent to watch: Truck 263 - Ready ? In Front
+[I] 12-28 00:15:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-28 00:15:33 BadgerService: Keepalive scheduled in 900s
