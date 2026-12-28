@@ -1,21 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-27 21:00:32 ===
-[E] 12-22 10:13:57 BadgerService: Realtime: 168 consecutive failures � cooling down 5 min
-[I] 12-22 10:14:02 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-22 10:14:02 BadgerService: Keepalive scheduled in 900s
-[W] 12-22 10:14:02 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[W] 12-22 10:14:02 BadgerService: startRealtimeSync: in backoff for 294s more � skipping
-[I] 12-22 10:14:05 LogShipper: Shipped 283 log lines to badger-logs/android/samsung_sm-s921u.txt
-[E] 12-22 10:19:43 BadgerService: Realtime: 169 consecutive failures � cooling down 5 min
-[E] 12-22 10:19:43 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #169 in 300s)
-[E] 12-22 10:24:43 BadgerService: Unhandled coroutine: IndexOutOfBoundsException: index: 5, size: 5
-[E] 12-22 10:25:30 BadgerService: Realtime: 170 consecutive failures � cooling down 5 min
-[E] 12-22 10:25:30 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #170 in 300s)
-[I] 12-22 10:29:02 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-22 10:29:02 BadgerService: Keepalive scheduled in 900s
-[W] 12-22 10:29:02 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[W] 12-22 10:29:02 BadgerService: startRealtimeSync: in backoff for 87s more � skipping
-[I] 12-22 10:29:05 LogShipper: Shipped 293 log lines to badger-logs/android/samsung_sm-s921u.txt
-[E] 12-22 10:31:17 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #171 in 300s)
+=== samsung SM-S921U | v216 | shipped 2026-12-27 21:15:32 ===
 [E] 12-22 10:31:17 BadgerService: Realtime: 171 consecutive failures � cooling down 5 min
 [E] 12-22 10:37:03 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #172 in 300s)
 [E] 12-22 10:37:03 BadgerService: Realtime: 172 consecutive failures � cooling down 5 min
@@ -493,3 +476,26 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-27 20:57:07 WatchNotif: ? Successfully sent to watch: Truck 241 - In Back ? In Front
 [I] 12-27 21:00:32 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-27 21:00:32 BadgerService: Keepalive scheduled in 900s
+[I] 12-27 21:00:34 LogShipper: Shipped 494 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 12-27 21:01:52 WatchNotif: ?? Notif ID: -658231583
+[I] 12-27 21:01:52 TTS: Speaking: Truck 243, In Front
+[I] 12-27 21:01:52 WatchNotif: ? Successfully sent to watch: Truck 243 - In Back ? In Front
+[I] 12-27 21:01:52 WatchNotif: ?? PUSHING NOTIF: Truck 243 - In Back ? In Front (tag=watch_truck_243)
+[I] 12-27 21:06:54 TTS: Speaking: Truck 256, In Front
+[I] 12-27 21:06:54 WatchNotif: ?? PUSHING NOTIF: Truck 256 - In Back ? In Front (tag=watch_truck_256)
+[I] 12-27 21:06:54 WatchNotif: ?? Notif ID: -658231549
+[I] 12-27 21:06:54 WatchNotif: ? Successfully sent to watch: Truck 256 - In Back ? In Front
+[I] 12-27 21:11:55 TTS: Speaking: Truck 148, In Front
+[I] 12-27 21:11:55 WatchNotif: ?? PUSHING NOTIF: Truck 148 - Ready ? In Front (tag=watch_truck_148)
+[I] 12-27 21:11:55 WatchNotif: ?? Notif ID: -658232539
+[I] 12-27 21:11:55 WatchNotif: ? Successfully sent to watch: Truck 148 - Ready ? In Front
+[I] 12-27 21:14:50 TTS: Speaking: Truck 231-1, On Route
+[I] 12-27 21:14:50 WatchNotif: ?? PUSHING NOTIF: Truck 231-1 - In Door ? On Route (tag=watch_truck_231-1)
+[I] 12-27 21:14:50 WatchNotif: ?? Notif ID: -1200389020
+[I] 12-27 21:14:50 WatchNotif: ? Successfully sent to watch: Truck 231-1 - In Door ? On Route
+[I] 12-27 21:14:55 TTS: Speaking: Truck 248-2, In Door
+[I] 12-27 21:14:55 WatchNotif: ?? PUSHING NOTIF: Truck 248-2 - In Front ? In Door (tag=watch_truck_248-2)
+[I] 12-27 21:14:55 WatchNotif: ?? Notif ID: -1200352501
+[I] 12-27 21:14:55 WatchNotif: ? Successfully sent to watch: Truck 248-2 - In Front ? In Door
+[I] 12-27 21:15:32 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-27 21:15:32 BadgerService: Keepalive scheduled in 900s
