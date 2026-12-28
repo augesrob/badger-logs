@@ -1,9 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-28 02:00:33 ===
-[I] 12-23 01:59:03 BadgerService: Keepalive scheduled in 900s
-[W] 12-23 01:59:03 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-23 01:59:05 LogShipper: Shipped 302 log lines to badger-logs/android/samsung_sm-s921u.txt
-[W] 12-23 02:12:42 BadgerService: Doze exit -- WebSocket not SUBSCRIBED, reconnecting
-[I] 12-23 02:14:03 BadgerService: Keepalive scheduled in 900s
+=== samsung SM-S921U | v216 | shipped 2026-12-28 02:15:33 ===
 [W] 12-23 02:14:03 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-23 02:14:03 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-23 02:14:05 LogShipper: Shipped 306 log lines to badger-logs/android/samsung_sm-s921u.txt
@@ -493,3 +488,14 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-28 02:00:07 WatchNotif: ? Successfully sent to watch: Truck 199 - In Front ? In Door
 [I] 12-28 02:00:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-28 02:00:33 BadgerService: Keepalive scheduled in 900s
+[I] 12-28 02:00:35 LogShipper: Shipped 494 log lines to badger-logs/android/samsung_sm-s921u.txt
+[I] 12-28 02:01:54 TTS: Speaking: Truck 152, Put Away
+[I] 12-28 02:01:54 WatchNotif: ?? PUSHING NOTIF: Truck 152 - In Door ? Put Away (tag=watch_truck_152)
+[I] 12-28 02:01:54 WatchNotif: ?? Notif ID: -658232514
+[I] 12-28 02:01:54 WatchNotif: ? Successfully sent to watch: Truck 152 - In Door ? Put Away
+[W] 12-28 02:03:10 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
+[W] 12-28 02:03:12 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-28 02:03:58 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
+[I] 12-28 02:04:10 BadgerService: Realtime subscribed OK -- badger-svc-ee72a218-ca49-43d2-9d6d-0e17edf3413a status=SUBSCRIBED
+[I] 12-28 02:15:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-28 02:15:33 BadgerService: Keepalive scheduled in 900s
