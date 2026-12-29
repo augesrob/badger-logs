@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-27 16:57:55 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-28 18:29:35 ===
 [I] 12-26 17:42:54 BadgerService: Keepalive scheduled in 900s
 [I] 12-26 17:42:57 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s938u.txt
 [W] 12-26 17:48:18 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
@@ -340,3 +340,44 @@
 [I] 12-27 16:57:55 BadgerService: Keepalive scheduled in 900s
 [W] 12-27 16:57:55 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-27 16:57:55 FCM: ?? FCM Token: el5vhD6iTICzS-Ij5-JN...
+[E] 12-27 16:57:55 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 12-27 16:57:56 TTS: Engine initialized OK
+[I] 12-27 16:57:56 TTS: Speaking: Badger live monitoring active
+[I] 12-27 16:57:56 AuthManager: HWID silent login OK
+[I] 12-27 16:57:56 AuthManager: Sign in OK — augesrob role=admin
+[I] 12-27 16:57:56 AuthManager: Profile realtime watch started for 1520c91a-f7ef-4a96-946b-31c18015a0c3
+[I] 12-27 16:57:57 BadgerService: Realtime subscribed OK -- badger-svc-c7afb70b-fb9f-42c9-bca5-98110292eab9 status=SUBSCRIBED
+[I] 12-27 16:57:57 LogShipper: Shipped 341 log lines to badger-logs/android/samsung_sm-s938u.txt
+[I] 12-27 16:58:04 AppUpdater: Checking via website (current=216)
+[I] 12-27 16:58:05 AppUpdater: Up to date via website (current=216 latest=216)
+[I] 12-27 16:58:05 AppUpdater: Checking via GitHub direct (current=216)
+[I] 12-27 16:58:06 AppUpdater: Up to date via GitHub (current=216 latest=216)
+[I] 12-27 16:58:06 AppUpdater: Checking via website (current=0)
+[I] 12-27 16:58:06 AppUpdater: Update found via website: access-v216
+[I] 12-27 16:58:09 BadgerService: User explicitly stopped service -- keepalive cancelled
+[I] 12-28 18:14:35 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
+[I] 12-28 18:14:35 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
+[W] 12-28 18:14:35 AuthManager: JWT refresh failed: No refresh token found in current session
+[I] 12-28 18:14:35 AuthManager: Session expired — trying HWID silent login
+[I] 12-28 18:14:35 AuthManager: HWID silent login for rfa1991@gmail.com
+[I] 12-28 18:14:35 MainActivity: BadgerService started (mic=true)
+[I] 12-28 18:14:35 AppUpdater: Checking via website (current=216)
+[I] 12-28 18:14:35 BadgerService: Keepalive scheduled in 900s
+[I] 12-28 18:14:35 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
+[I] 12-28 18:14:35 FCM: ?? FCM Token: el5vhD6iTICzS-Ij5-JN...
+[E] 12-28 18:14:35 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 12-28 18:14:35 TTS: Engine initialized OK
+[I] 12-28 18:14:35 TTS: Speaking: Badger live monitoring active
+[I] 12-28 18:14:36 AuthManager: HWID silent login OK
+[I] 12-28 18:14:36 AuthManager: Sign in OK — augesrob role=admin
+[I] 12-28 18:14:36 AuthManager: Profile realtime watch started for 1520c91a-f7ef-4a96-946b-31c18015a0c3
+[I] 12-28 18:14:36 AppUpdater: Up to date via website (current=216 latest=216)
+[I] 12-28 18:14:36 AppUpdater: Checking via GitHub direct (current=216)
+[I] 12-28 18:14:36 BadgerService: Realtime subscribed OK -- badger-svc-80b381dd-ec07-4a1d-9c42-31380165808e status=SUBSCRIBED
+[I] 12-28 18:14:37 AppUpdater: Up to date via GitHub (current=216 latest=216)
+[I] 12-28 18:29:35 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-28 18:29:35 BadgerService: Keepalive scheduled in 900s
