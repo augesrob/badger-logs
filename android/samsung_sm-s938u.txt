@@ -1,11 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-28 20:38:17 ===
-[W] 12-26 17:48:18 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
-[E] 12-26 17:48:18 BadgerService: Unhandled coroutine: IndexOutOfBoundsException: index: 3, size: 2
-[W] 12-26 17:48:20 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[E] 12-26 17:49:06 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
-[I] 12-26 17:49:19 BadgerService: Realtime subscribed OK -- badger-svc-f8dba117-42b0-479f-9adc-f5dae995900d status=SUBSCRIBED
-[W] 12-26 17:57:08 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
-[E] 12-26 17:57:09 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname (retry #1 in 10s)
+=== samsung SM-S938U | v216 | shipped 2026-12-28 20:53:17 ===
 [E] 12-26 17:57:09 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
 [W] 12-26 17:57:15 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
 [W] 12-26 17:57:15 BadgerService: startRealtimeSync: in backoff for 3s more � skipping
@@ -499,3 +492,10 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-28 20:32:45 WatchNotif: ? Successfully sent to watch: Truck 223-1 - In Front ? In Door
 [I] 12-28 20:38:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-28 20:38:17 BadgerService: Keepalive scheduled in 900s
+[I] 12-28 20:38:19 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s938u.txt
+[I] 12-28 20:42:30 TTS: Speaking: Truck 222-1, On Route
+[I] 12-28 20:42:30 WatchNotif: ?? Notif ID: -1200417850
+[I] 12-28 20:42:30 WatchNotif: ?? PUSHING NOTIF: Truck 222-1 - In Door ? On Route (tag=watch_truck_222-1)
+[I] 12-28 20:42:30 WatchNotif: ? Successfully sent to watch: Truck 222-1 - In Door ? On Route
+[I] 12-28 20:53:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-28 20:53:17 BadgerService: Keepalive scheduled in 900s
