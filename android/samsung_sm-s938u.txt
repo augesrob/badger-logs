@@ -1,31 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-29 02:53:17 ===
-[I] 12-28 18:38:16 BadgerService: Keepalive scheduled in 900s
-[I] 12-28 18:38:18 LogShipper: Shipped 402 log lines to badger-logs/android/samsung_sm-s938u.txt
-[I] 12-28 18:53:17 BadgerApp: WebSocket URL will be: wss://vjmvuqunedyuovtqtotj.supabase.co/realtime/v1/websocket
-[I] 12-28 18:53:17 BadgerApp: App started v216 — REST: https://vjmvuqunedyuovtqtotj.supabase.co
-[W] 12-28 18:53:17 BadgerService: FGS microphone blocked � starting without mic FGS type
-[W] 12-28 18:53:17 AuthManager: JWT refresh failed: No refresh token found in current session
-[I] 12-28 18:53:17 AuthManager: Session expired — trying HWID silent login
-[I] 12-28 18:53:17 AuthManager: HWID silent login for rfa1991@gmail.com
-[I] 12-28 18:53:17 BadgerService: Keepalive scheduled in 900s
-[I] 12-28 18:53:17 BadgerService: Service started � URL: https://vjmvuqunedyuovtqtotj.supabase.co
-[I] 12-28 18:53:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-28 18:53:17 BadgerService: Keepalive scheduled in 900s
-[W] 12-28 18:53:17 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
-[I] 12-28 18:53:17 FCM: ?? FCM Token: el5vhD6iTICzS-Ij5-JN...
-[E] 12-28 18:53:17 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
-Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
-
-[I] 12-28 18:53:17 TTS: Engine initialized OK
-[I] 12-28 18:53:17 TTS: Speaking: Badger live monitoring active
-[I] 12-28 18:53:18 AuthManager: HWID silent login OK
-[I] 12-28 18:53:18 AuthManager: Sign in OK — augesrob role=admin
-[I] 12-28 18:53:18 AuthManager: Profile realtime watch started for 1520c91a-f7ef-4a96-946b-31c18015a0c3
-[I] 12-28 18:53:18 BadgerService: Realtime subscribed OK -- badger-svc-bf2be541-0fbd-45cf-b3de-23fa70f3e525 status=SUBSCRIBED
-[I] 12-28 18:53:18 LogShipper: Shipped 415 log lines to badger-logs/android/samsung_sm-s938u.txt
-[I] 12-28 19:08:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-28 19:08:17 BadgerService: Keepalive scheduled in 900s
-[I] 12-28 19:08:18 LogShipper: Shipped 427 log lines to badger-logs/android/samsung_sm-s938u.txt
+=== samsung SM-S938U | v216 | shipped 2026-12-29 03:08:17 ===
 [I] 12-28 19:08:48 TTS: Speaking: Truck 215, Yard
 [I] 12-28 19:08:48 WatchNotif: ?? Notif ID: -658231674
 [I] 12-28 19:08:48 WatchNotif: ?? PUSHING NOTIF: Truck 215 - In Door ? Yard (tag=watch_truck_215)
@@ -499,3 +472,30 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-29 02:49:31 WatchNotif: ? Successfully sent to watch: Truck 160 - In Door ? Put Away
 [I] 12-29 02:53:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-29 02:53:17 BadgerService: Keepalive scheduled in 900s
+[I] 12-29 02:53:19 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s938u.txt
+[I] 12-29 02:54:59 TTS: Speaking: Truck 263, In Door
+[I] 12-29 02:55:00 WatchNotif: ?? Notif ID: -658231521
+[I] 12-29 02:55:00 WatchNotif: ?? PUSHING NOTIF: Truck 263 - In Front ? In Door (tag=watch_truck_263)
+[I] 12-29 02:55:00 WatchNotif: ? Successfully sent to watch: Truck 263 - In Front ? In Door
+[I] 12-29 02:55:01 TTS: Speaking: Truck 230, Put Away
+[I] 12-29 02:55:01 WatchNotif: ?? PUSHING NOTIF: Truck 230 - In Door ? Put Away (tag=watch_truck_230)
+[I] 12-29 02:55:01 WatchNotif: ?? Notif ID: -658231617
+[I] 12-29 02:55:01 WatchNotif: ? Successfully sent to watch: Truck 230 - In Door ? Put Away
+[I] 12-29 02:56:35 TTS: Speaking: Truck 244, Put Away
+[I] 12-29 02:56:35 WatchNotif: ?? PUSHING NOTIF: Truck 244 - In Door ? Put Away (tag=watch_truck_244)
+[I] 12-29 02:56:35 WatchNotif: ?? Notif ID: -658231582
+[I] 12-29 02:56:35 WatchNotif: ? Successfully sent to watch: Truck 244 - In Door ? Put Away
+[I] 12-29 02:56:38 TTS: Speaking: Truck 245, In Door
+[I] 12-29 02:56:38 WatchNotif: ?? PUSHING NOTIF: Truck 245 - In Front ? In Door (tag=watch_truck_245)
+[I] 12-29 02:56:38 WatchNotif: ?? Notif ID: -658231581
+[I] 12-29 02:56:38 WatchNotif: ? Successfully sent to watch: Truck 245 - In Front ? In Door
+[I] 12-29 02:56:43 TTS: Speaking: Door 13A, Done For Night
+[I] 12-29 02:56:43 WatchNotif: ?? PUSHING NOTIF: Door 13A - Loading ? Done For Night (tag=watch_door_13A)
+[I] 12-29 02:56:43 WatchNotif: ?? Notif ID: -108073026
+[I] 12-29 02:56:43 WatchNotif: ? Successfully sent to watch: Door 13A - Loading ? Done For Night
+[I] 12-29 02:58:16 TTS: Speaking: Door 14B, Done For Night
+[I] 12-29 02:58:16 WatchNotif: ?? PUSHING NOTIF: Door 14B - Loading ? Done For Night (tag=watch_door_14B)
+[I] 12-29 02:58:16 WatchNotif: ?? Notif ID: -108072994
+[I] 12-29 02:58:16 WatchNotif: ? Successfully sent to watch: Door 14B - Loading ? Done For Night
+[I] 12-29 03:08:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-29 03:08:17 BadgerService: Keepalive scheduled in 900s
