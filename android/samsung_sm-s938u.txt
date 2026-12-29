@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-28 18:53:17 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-28 19:08:17 ===
 [I] 12-26 17:42:54 BadgerService: Keepalive scheduled in 900s
 [I] 12-26 17:42:57 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s938u.txt
 [W] 12-26 17:48:18 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
@@ -414,3 +414,15 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-28 18:53:17 BadgerService: Keepalive scheduled in 900s
 [W] 12-28 18:53:17 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
 [I] 12-28 18:53:17 FCM: ?? FCM Token: el5vhD6iTICzS-Ij5-JN...
+[E] 12-28 18:53:17 BadgerRepo: ❌ updateFCMToken failed: Serializer for class 'Any' is not found.
+Please ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.
+
+[I] 12-28 18:53:17 TTS: Engine initialized OK
+[I] 12-28 18:53:17 TTS: Speaking: Badger live monitoring active
+[I] 12-28 18:53:18 AuthManager: HWID silent login OK
+[I] 12-28 18:53:18 AuthManager: Sign in OK — augesrob role=admin
+[I] 12-28 18:53:18 AuthManager: Profile realtime watch started for 1520c91a-f7ef-4a96-946b-31c18015a0c3
+[I] 12-28 18:53:18 BadgerService: Realtime subscribed OK -- badger-svc-bf2be541-0fbd-45cf-b3de-23fa70f3e525 status=SUBSCRIBED
+[I] 12-28 18:53:18 LogShipper: Shipped 415 log lines to badger-logs/android/samsung_sm-s938u.txt
+[I] 12-28 19:08:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-28 19:08:17 BadgerService: Keepalive scheduled in 900s
