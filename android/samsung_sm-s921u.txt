@@ -1,21 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-28 19:30:33 ===
-[I] 12-28 00:57:07 WatchNotif: ? Successfully sent to watch: Truck 158 - In Front ? In Door
-[I] 12-28 00:57:22 TTS: Speaking: Truck 238, In Front
-[I] 12-28 00:57:22 WatchNotif: ?? PUSHING NOTIF: Truck 238 - Ready ? In Front (tag=watch_truck_238)
-[I] 12-28 00:57:22 WatchNotif: ?? Notif ID: -658231609
-[I] 12-28 00:57:22 WatchNotif: ? Successfully sent to watch: Truck 238 - Ready ? In Front
-[I] 12-28 00:57:27 TTS: Speaking: Truck 242, In Front
-[I] 12-28 00:57:27 WatchNotif: ?? PUSHING NOTIF: Truck 242 - Ready ? In Front (tag=watch_truck_242)
-[I] 12-28 00:57:27 WatchNotif: ?? Notif ID: -658231584
-[I] 12-28 00:57:27 WatchNotif: ? Successfully sent to watch: Truck 242 - Ready ? In Front
-[I] 12-28 00:57:32 TTS: Speaking: Truck 256, In Door
-[I] 12-28 00:57:32 WatchNotif: ?? PUSHING NOTIF: Truck 256 - In Front ? In Door (tag=watch_truck_256)
-[I] 12-28 00:57:32 WatchNotif: ?? Notif ID: -658231549
-[I] 12-28 00:57:32 WatchNotif: ? Successfully sent to watch: Truck 256 - In Front ? In Door
-[I] 12-28 01:00:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-28 01:00:33 BadgerService: Keepalive scheduled in 900s
-[I] 12-28 01:00:35 LogShipper: Shipped 426 log lines to badger-logs/android/samsung_sm-s921u.txt
-[I] 12-28 01:02:14 TTS: Speaking: Truck 148, Put Away
+=== samsung SM-S921U | v216 | shipped 2026-12-28 19:45:33 ===
 [I] 12-28 01:02:14 WatchNotif: ?? PUSHING NOTIF: Truck 148 - 12B ? Put Away (tag=watch_truck_148)
 [I] 12-28 01:02:14 WatchNotif: ?? Notif ID: -658232539
 [I] 12-28 01:02:14 WatchNotif: ? Successfully sent to watch: Truck 148 - 12B ? Put Away
@@ -499,3 +482,20 @@
 [I] 12-28 19:30:06 WatchNotif: ? Successfully sent to watch: Truck 248-2 - Trailer Area ? In Front
 [I] 12-28 19:30:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-28 19:30:33 BadgerService: Keepalive scheduled in 900s
+[I] 12-28 19:30:36 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-28 19:31:00 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[I] 12-28 19:31:01 BadgerService: Realtime subscribed OK -- badger-svc-71a92d2e-ede5-4c68-b425-d9483e03f6d0 status=SUBSCRIBED
+[W] 12-28 19:31:42 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[E] 12-28 19:31:53 BadgerRepo: getLiveMovement FAILED: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms]
+[E] 12-28 19:31:53 BadgerService: Realtime setup error: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms] (retry #1 in 10s)
+[I] 12-28 19:32:04 BadgerService: Realtime subscribed OK -- badger-svc-cd6ca589-3fc7-41c2-bc70-85ca3cb9eeef status=SUBSCRIBED
+[I] 12-28 19:34:17 TTS: Speaking: Truck 223-1, In Front
+[I] 12-28 19:34:17 WatchNotif: ?? Notif ID: -1200416889
+[I] 12-28 19:34:17 WatchNotif: ?? PUSHING NOTIF: Truck 223-1 - Trailer Area ? In Front (tag=watch_truck_223-1)
+[I] 12-28 19:34:17 WatchNotif: ? Successfully sent to watch: Truck 223-1 - Trailer Area ? In Front
+[I] 12-28 19:37:57 TTS: Speaking: Truck 215, Put Away
+[I] 12-28 19:37:57 WatchNotif: ?? PUSHING NOTIF: Truck 215 - Yard ? Put Away (tag=watch_truck_215)
+[I] 12-28 19:37:57 WatchNotif: ?? Notif ID: -658231674
+[I] 12-28 19:37:57 WatchNotif: ? Successfully sent to watch: Truck 215 - Yard ? Put Away
+[I] 12-28 19:45:33 BadgerService: Keepalive scheduled in 900s
+[I] 12-28 19:45:33 BadgerService: Keepalive alarm fired -- service alive, rescheduling
