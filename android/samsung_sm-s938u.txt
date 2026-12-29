@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-28 19:38:17 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-28 20:08:17 ===
 [I] 12-26 17:42:54 BadgerService: Keepalive scheduled in 900s
 [I] 12-26 17:42:57 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s938u.txt
 [W] 12-26 17:48:18 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
@@ -468,3 +468,14 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-28 19:37:57 WatchNotif: ? Successfully sent to watch: Truck 215 - Yard ? Put Away
 [I] 12-28 19:38:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-28 19:38:17 BadgerService: Keepalive scheduled in 900s
+[I] 12-28 19:38:19 LogShipper: Shipped 469 log lines to badger-logs/android/samsung_sm-s938u.txt
+[I] 12-28 19:53:17 BadgerService: Keepalive scheduled in 900s
+[I] 12-28 19:53:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[W] 12-28 19:53:47 LogShipper: Ship failed HTTP 400: {"message": "We received a malformed request from your client. Sorry about that. Please try resubmitting your request an
+[W] 12-28 19:58:53 BadgerService: Heartbeat ping failed: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A, request_timeout=10000 ms] -- restarting
+[E] 12-28 19:59:15 BadgerService: Realtime setup error: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/staging_doors?order=door_number.asc.nullslast%2Cdoor_side.asc.nullslast&select=%2A, request_timeout=10000 ms] (retry #1 in 10s)
+[E] 12-28 19:59:36 BadgerRepo: getLiveMovement FAILED: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms]
+[E] 12-28 19:59:36 BadgerService: Realtime setup error: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms] (retry #2 in 20s)
+[I] 12-28 19:59:58 BadgerService: Realtime subscribed OK -- badger-svc-5e7ddd33-e522-40d7-8aa8-b4b5abe9cf73 status=SUBSCRIBED
+[I] 12-28 20:08:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-28 20:08:17 BadgerService: Keepalive scheduled in 900s
