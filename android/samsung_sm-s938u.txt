@@ -1,15 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-28 20:53:17 ===
-[E] 12-26 17:57:09 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
-[W] 12-26 17:57:15 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[W] 12-26 17:57:15 BadgerService: startRealtimeSync: in backoff for 3s more � skipping
-[I] 12-26 17:57:20 BadgerService: Realtime subscribed OK -- badger-svc-27f2d574-b399-4f36-a05c-396ad4b58e9b status=SUBSCRIBED
-[I] 12-26 17:57:54 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-26 17:57:54 BadgerService: Keepalive scheduled in 900s
-[I] 12-26 17:57:56 LogShipper: Shipped 316 log lines to badger-logs/android/samsung_sm-s938u.txt
-[I] 12-26 18:12:54 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-26 18:12:54 BadgerService: Keepalive scheduled in 900s
-[I] 12-26 18:12:56 LogShipper: Shipped 319 log lines to badger-logs/android/samsung_sm-s938u.txt
-[I] 12-26 18:27:54 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+=== samsung SM-S938U | v216 | shipped 2026-12-28 21:08:17 ===
 [I] 12-26 18:27:54 BadgerService: Keepalive scheduled in 900s
 [I] 12-26 18:27:56 LogShipper: Shipped 322 log lines to badger-logs/android/samsung_sm-s938u.txt
 [I] 12-26 18:42:54 BadgerService: Keepalive alarm fired -- service alive, rescheduling
@@ -499,3 +488,14 @@ Please ensure that class is marked as '@Serializable' and that the serialization
 [I] 12-28 20:42:30 WatchNotif: ? Successfully sent to watch: Truck 222-1 - In Door ? On Route
 [I] 12-28 20:53:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-28 20:53:17 BadgerService: Keepalive scheduled in 900s
+[I] 12-28 20:53:19 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s938u.txt
+[I] 12-28 21:05:40 TTS: Speaking: Truck 189-1, On Route
+[I] 12-28 21:05:40 WatchNotif: ?? PUSHING NOTIF: Truck 189-1 - In Door ? On Route (tag=watch_truck_189-1)
+[I] 12-28 21:05:40 WatchNotif: ?? Notif ID: -1201155898
+[I] 12-28 21:05:40 WatchNotif: ? Successfully sent to watch: Truck 189-1 - In Door ? On Route
+[I] 12-28 21:05:42 TTS: Speaking: Truck 177-2, In Door
+[I] 12-28 21:05:43 WatchNotif: ?? PUSHING NOTIF: Truck 177-2 - In Front ? In Door (tag=watch_truck_177-2)
+[I] 12-28 21:05:43 WatchNotif: ?? Notif ID: -1201187610
+[I] 12-28 21:05:43 WatchNotif: ? Successfully sent to watch: Truck 177-2 - In Front ? In Door
+[I] 12-28 21:08:17 BadgerService: Keepalive scheduled in 900s
+[I] 12-28 21:08:17 BadgerService: Keepalive alarm fired -- service alive, rescheduling
