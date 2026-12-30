@@ -1,4 +1,4 @@
-=== samsung SM-S921U | v216 | shipped 2026-12-30 06:41:03 ===
+=== samsung SM-S921U | v216 | shipped 2026-12-30 06:56:03 ===
 [I] 12-29 18:56:05 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s921u.txt
 [E] 12-29 18:59:31 BadgerService: Realtime: 194 consecutive failures � cooling down 5 min
 [E] 12-29 18:59:31 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=SUBSCRIBING) (retry #194 in 300s)
@@ -396,3 +396,13 @@
 [I] 12-30 06:41:03 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-30 06:41:03 BadgerService: Keepalive scheduled in 900s
 [W] 12-30 06:41:03 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[I] 12-30 06:41:06 LogShipper: Shipped 397 log lines to badger-logs/android/samsung_sm-s921u.txt
+[W] 12-30 06:43:27 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[W] 12-30 06:54:10 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
+[E] 12-30 06:54:10 BadgerService: Realtime setup error: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname (retry #266 in 300s)
+[E] 12-30 06:54:10 BadgerRepo: getLiveMovement FAILED: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29 (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname
+[E] 12-30 06:54:10 BadgerService: Realtime: 266 consecutive failures � cooling down 5 min
+[I] 12-30 06:56:03 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-30 06:56:03 BadgerService: Keepalive scheduled in 900s
+[W] 12-30 06:56:03 BadgerService: Keepalive: WebSocket not SUBSCRIBED, reconnecting
+[W] 12-30 06:56:03 BadgerService: startRealtimeSync: in backoff for 187s more � skipping
