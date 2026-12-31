@@ -1,9 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-31 04:08:19 ===
-[I] 12-30 18:23:19 BadgerService: Keepalive alarm fired -- service alive, rescheduling
-[I] 12-30 18:23:20 LogShipper: Shipped 415 log lines to badger-logs/android/samsung_sm-s938u.txt
-[W] 12-30 18:31:22 BadgerService: Heartbeat ping failed: HTTP request to https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/status_values?limit=1&select=%2A (GET) failed with message: Unable to resolve host "vjmvuqunedyuovtqtotj.supabase.co": No address associated with hostname -- restarting
-[W] 12-30 18:31:24 BadgerService: Network available -- WebSocket not SUBSCRIBED, reconnecting
-[E] 12-30 18:32:11 BadgerService: Realtime setup error: channel.subscribe timed out after 45s (status=UNSUBSCRIBING) (retry #1 in 10s)
+=== samsung SM-S938U | v216 | shipped 2026-12-31 04:23:19 ===
 [I] 12-30 18:32:23 BadgerService: Realtime subscribed OK -- badger-svc-ed957ce2-0504-4a05-895f-ed2e0c7c6174 status=SUBSCRIBED
 [I] 12-30 18:36:50 TTS: Speaking: Truck 148, Ready
 [I] 12-30 18:36:51 WatchNotif: ?? PUSHING NOTIF: Truck 148 - Put Away ? Ready (tag=watch_truck_148)
@@ -499,3 +494,8 @@
 [I] 12-31 03:53:21 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s938u.txt
 [I] 12-31 04:08:19 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-31 04:08:19 BadgerService: Keepalive scheduled in 900s
+[I] 12-31 04:08:21 LogShipper: Shipped 500 log lines to badger-logs/android/samsung_sm-s938u.txt
+[W] 12-31 04:12:02 BadgerService: Heartbeat: channel SUBSCRIBING -- restarting
+[I] 12-31 04:12:04 BadgerService: Realtime subscribed OK -- badger-svc-a245abdc-8304-4883-aa0c-c63eead095c2 status=SUBSCRIBED
+[I] 12-31 04:23:19 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-31 04:23:19 BadgerService: Keepalive scheduled in 900s
