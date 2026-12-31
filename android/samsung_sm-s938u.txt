@@ -1,4 +1,4 @@
-=== samsung SM-S938U | v216 | shipped 2026-12-31 13:38:20 ===
+=== samsung SM-S938U | v216 | shipped 2026-12-31 13:53:20 ===
 [I] 12-30 20:19:51 WatchNotif: ?? Notif ID: -1200389020
 [I] 12-30 20:19:51 WatchNotif: ? Successfully sent to watch: Truck 231-1 - 8 ? On Route
 [I] 12-30 20:19:55 TTS: Speaking: Truck 231-1, 8
@@ -222,3 +222,8 @@ g=watch_door_15B)
 [I] 12-31 13:23:21 LogShipper: Shipped 220 log lines to badger-logs/android/samsung_sm-s938u.txt
 [I] 12-31 13:38:20 BadgerService: Keepalive alarm fired -- service alive, rescheduling
 [I] 12-31 13:38:20 BadgerService: Keepalive scheduled in 900s
+[I] 12-31 13:38:21 LogShipper: Shipped 223 log lines to badger-logs/android/samsung_sm-s938u.txt
+[W] 12-31 13:45:01 BadgerService: Heartbeat poll: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms]
+[E] 12-31 13:45:01 BadgerRepo: getLiveMovement FAILED: Request timeout has expired [url=https://vjmvuqunedyuovtqtotj.supabase.co/rest/v1/live_movement?select=%2A%2Cstatus_values%28status_name%2Cstatus_color%29, request_timeout=10000 ms]
+[I] 12-31 13:53:20 BadgerService: Keepalive alarm fired -- service alive, rescheduling
+[I] 12-31 13:53:20 BadgerService: Keepalive scheduled in 900s
